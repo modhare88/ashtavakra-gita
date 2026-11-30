@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 18 — The Hundred Verses on the Knower — Aṣṭāvakra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Aṣṭāvakra</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ तत्सत् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Aṣṭāvakra</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Aṣṭāvakra Gītā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 18 — The Hundred Verses on the Knower</a><span>&rsaquo;</span><span class="here">Adhyāya 18 — The Hundred Verses on the Knower</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 18 — The Hundred Verses on the Knower</span><span class="bl-mr lang-mr">अष्टादशः अध्यायः — ज्ञान्यावरील शंभर श्लोक</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">अष्टादशः अध्यायः</div>
+<p class="meta"><span class="bl-en lang-en">The Hundred Verses on the Knower</span><span class="bl-mr lang-mr">ज्ञान्यावरील शंभर श्लोक</span> &middot; <span class="bl-en lang-en">100 verses</span><span class="bl-mr lang-mr">100 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The great chapter — one hundred verses on the knower. &#x27;For whom, at the dawn of awakening, all delusion becomes like a dream — homage to that blissful, peaceful radiance.&#x27; Verse by verse, every facet of jīvanmukti is held up to the light.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>महाअध्याय — ज्ञान्यावर शंभर श्लोक. &#x27;ज्याच्यासाठी बोधाच्या उदयाला सर्व मोह स्वप्नासारखा होतो — त्या आनंदमय, शांत तेजाला नमस्कार.&#x27; श्लोकामागून श्लोक, जीवनमुक्तीचे प्रत्येक पैलू प्रकाशात आणले जातात.</p></div>
+
+<ul class="themes"><li><span class="bl-en lang-en">the dawn of awakening (bodhodaya)</span><span class="bl-mr lang-mr">बोधाचा उदय</span></li><li><span class="bl-en lang-en">delusion seen as a dream</span><span class="bl-mr lang-mr">मोह स्वप्नासारखा पाहणे</span></li><li><span class="bl-en lang-en">one hundred facets of the knower</span><span class="bl-mr lang-mr">ज्ञान्याचे शंभर पैलू</span></li><li><span class="bl-en lang-en">homage to peaceful radiance</span><span class="bl-mr lang-mr">शांत तेजाला नमस्कार</span></li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="100"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="100" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span><span class="deva verse-first">यस्य बोधोदये तावत्स्वप्नवद् भवति भ्रमः।</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+  <span><span class="deva verse-first">अर्जयित्वाखिलान् अर्थान् भोगानाप्नोति पुष्कलान्।</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+  <span><span class="deva verse-first">कर्तव्यदुःखमार्तण्डज्वालादग्धान्तरात्मनः।</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+  <span><span class="deva verse-first">भवोऽयं भावनामात्रो न किंचित् परमर्थतः।</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+  <span><span class="deva verse-first">न दूरं न च संकोचाल्लब्धमेवात्मनः पदं।</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></span>
+  <span><span class="deva verse-first">व्यामोहमात्रविरतौ स्वरूपादानमात्रतः।</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></span>
+  <span><span class="deva verse-first">समस्तं कल्पनामात्रमात्मा मुक्तः सनातनः।</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 8</span><span class="bl-mr lang-mr">श्लोक 8</span></span>
+  <span><span class="deva verse-first">आत्मा ब्रह्मेति निश्चित्य भावाभावौ च कल्पितौ।</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 9</span><span class="bl-mr lang-mr">श्लोक 9</span></span>
+  <span><span class="deva verse-first">अयं सोऽहमयं नाहं इति क्षीणा विकल्पना।</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 10</span><span class="bl-mr lang-mr">श्लोक 10</span></span>
+  <span><span class="deva verse-first">न विक्षेपो न चैकाग्र्यं नातिबोधो न मूढता।</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 11</span><span class="bl-mr lang-mr">श्लोक 11</span></span>
+  <span><span class="deva verse-first">स्वाराज्ये भैक्षवृत्तौ च लाभालाभे जने वने।</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 12</span><span class="bl-mr lang-mr">श्लोक 12</span></span>
+  <span><span class="deva verse-first">क्व धर्मः क्व च वा कामः क्व चार्थः क्व विवेकिता।</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 13</span><span class="bl-mr lang-mr">श्लोक 13</span></span>
+  <span><span class="deva verse-first">कृत्यं किमपि नैवास्ति न कापि हृदि रंजना।</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 14</span><span class="bl-mr lang-mr">श्लोक 14</span></span>
+  <span><span class="deva verse-first">क्व मोहः क्व च वा विश्वं क्व तद् ध्यानं क्व मुक्तता।</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 15</span><span class="bl-mr lang-mr">श्लोक 15</span></span>
+  <span><span class="deva verse-first">येन विश्वमिदं दृष्टं स नास्तीति करोतु वै।</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 16</span><span class="bl-mr lang-mr">श्लोक 16</span></span>
+  <span><span class="deva verse-first">येन दृष्टं परं ब्रह्म सोऽहं ब्रह्मेति चिन्तयेत्।</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 17</span><span class="bl-mr lang-mr">श्लोक 17</span></span>
+  <span><span class="deva verse-first">दृष्टो येनात्मविक्षेपो निरोधं कुरुते त्वसौ।</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 18</span><span class="bl-mr lang-mr">श्लोक 18</span></span>
+  <span><span class="deva verse-first">धीरो लोकविपर्यस्तो वर्तमानोऽपि लोकवत्।</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 19</span><span class="bl-mr lang-mr">श्लोक 19</span></span>
+  <span><span class="deva verse-first">भावाभावविहीनो यस्तृप्तो निर्वासनो बुधः।</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 20</span><span class="bl-mr lang-mr">श्लोक 20</span></span>
+  <span><span class="deva verse-first">प्रवृत्तौ वा निवृत्तौ वा नैव धीरस्य दुर्ग्रहः।</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 21</span><span class="bl-mr lang-mr">श्लोक 21</span></span>
+  <span><span class="deva verse-first">निर्वासनो निरालंबः स्वच्छन्दो मुक्तबन्धनः।</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 22</span><span class="bl-mr lang-mr">श्लोक 22</span></span>
+  <span><span class="deva verse-first">असंसारस्य तु क्वापि न हर्षो न विषादिता।</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 23</span><span class="bl-mr lang-mr">श्लोक 23</span></span>
+  <span><span class="deva verse-first">कुत्रापि न जिहासास्ति नाशो वापि न कुत्रचित्।</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 24</span><span class="bl-mr lang-mr">श्लोक 24</span></span>
+  <span><span class="deva verse-first">प्रकृत्या शून्यचित्तस्य कुर्वतोऽस्य यदृच्छया।</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 25</span><span class="bl-mr lang-mr">श्लोक 25</span></span>
+  <span><span class="deva verse-first">कृतं देहेन कर्मेदं न मया शुद्धरूपिणा।</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 26</span><span class="bl-mr lang-mr">श्लोक 26</span></span>
+  <span><span class="deva verse-first">अतद्वादीव कुरुते न भवेदपि बालिशः।</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 27</span><span class="bl-mr lang-mr">श्लोक 27</span></span>
+  <span><span class="deva verse-first">नाविचारसुश्रान्तो धीरो विश्रान्तिमागतः।</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 28</span><span class="bl-mr lang-mr">श्लोक 28</span></span>
+  <span><span class="deva verse-first">असमाधेरविक्षेपान् न मुमुक्षुर्न चेतरः।</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 29</span><span class="bl-mr lang-mr">श्लोक 29</span></span>
+  <span><span class="deva verse-first">यस्यान्तः स्यादहंकारो न करोति करोति सः।</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 30</span><span class="bl-mr lang-mr">श्लोक 30</span></span>
+  <span><span class="deva verse-first">नोद्विग्नं न च सन्तुष्टमकर्तृ स्पन्दवर्जितं।</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 31</span><span class="bl-mr lang-mr">श्लोक 31</span></span>
+  <span><span class="deva verse-first">निर्ध्यातुं चेष्टितुं वापि यच्चित्तं न प्रवर्तते।</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 32</span><span class="bl-mr lang-mr">श्लोक 32</span></span>
+  <span><span class="deva verse-first">तत्त्वं यथार्थमाकर्ण्य मन्दः प्राप्नोति मूढतां।</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 33</span><span class="bl-mr lang-mr">श्लोक 33</span></span>
+  <span><span class="deva verse-first">एकाग्रता निरोधो वा मूढैरभ्यस्यते भृशं।</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 34</span><span class="bl-mr lang-mr">श्लोक 34</span></span>
+  <span><span class="deva verse-first">अप्रयत्नात् प्रयत्नाद् वा मूढो नाप्नोति निर्वृतिं।</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 35</span><span class="bl-mr lang-mr">श्लोक 35</span></span>
+  <span><span class="deva verse-first">शुद्धं बुद्धं प्रियं पूर्णं निष्प्रपंचं निरामयं।</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 36</span><span class="bl-mr lang-mr">श्लोक 36</span></span>
+  <span><span class="deva verse-first">नाप्नोति कर्मणा मोक्षं विमूढोऽभ्यासरूपिणा।</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 37</span><span class="bl-mr lang-mr">श्लोक 37</span></span>
+  <span><span class="deva verse-first">मूढो नाप्नोति तद् ब्रह्म यतो भवितुमिच्छति।</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 38</span><span class="bl-mr lang-mr">श्लोक 38</span></span>
+  <span><span class="deva verse-first">निराधारा ग्रहव्यग्रा मूढाः संसारपोषकाः।</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 39</span><span class="bl-mr lang-mr">श्लोक 39</span></span>
+  <span><span class="deva verse-first">न शान्तिं लभते मूढो यतः शमितुमिच्छति।</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 40</span><span class="bl-mr lang-mr">श्लोक 40</span></span>
+  <span><span class="deva verse-first">क्वात्मनो दर्शनं तस्य यद् दृष्टमवलंबते।</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 41</span><span class="bl-mr lang-mr">श्लोक 41</span></span>
+  <span><span class="deva verse-first">क्व निरोधो विमूढस्य यो निर्बन्धं करोति वै।</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 42</span><span class="bl-mr lang-mr">श्लोक 42</span></span>
+  <span><span class="deva verse-first">भावस्य भावकः कश्चिन् न किंचिद् भावकोपरः।</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 43</span><span class="bl-mr lang-mr">श्लोक 43</span></span>
+  <span><span class="deva verse-first">शुद्धमद्वयमात्मानं भावयन्ति कुबुद्धयः।</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 44</span><span class="bl-mr lang-mr">श्लोक 44</span></span>
+  <span><span class="deva verse-first">मुमुक्षोर्बुद्धिरालंबमन्तरेण न विद्यते।</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 45</span><span class="bl-mr lang-mr">श्लोक 45</span></span>
+  <span><span class="deva verse-first">विषयद्वीपिनो वीक्ष्य चकिताः शरणार्थिनः।</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 46</span><span class="bl-mr lang-mr">श्लोक 46</span></span>
+  <span><span class="deva verse-first">निर्वासनं हरिं दृष्ट्वा तूष्णीं विषयदन्तिनः।</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 47</span><span class="bl-mr lang-mr">श्लोक 47</span></span>
+  <span><span class="deva verse-first">न मुक्तिकारिकां धत्ते निःशङ्को युक्तमानसः।</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 48</span><span class="bl-mr lang-mr">श्लोक 48</span></span>
+  <span><span class="deva verse-first">वस्तुश्रवणमात्रेण शुद्धबुद्धिर्निराकुलः।</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 49</span><span class="bl-mr lang-mr">श्लोक 49</span></span>
+  <span><span class="deva verse-first">यदा यत्कर्तुमायाति तदा तत्कुरुते ऋजुः।</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 50</span><span class="bl-mr lang-mr">श्लोक 50</span></span>
+  <span><span class="deva verse-first">स्वातंत्र्यात्सुखमाप्नोति स्वातंत्र्याल्लभते परं।</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 51</span><span class="bl-mr lang-mr">श्लोक 51</span></span>
+  <span><span class="deva verse-first">अकर्तृत्वमभोक्तृत्वं स्वात्मनो मन्यते यदा।</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 52</span><span class="bl-mr lang-mr">श्लोक 52</span></span>
+  <span><span class="deva verse-first">उच्छृंखलाप्यकृतिका स्थितिर्धीरस्य राजते।</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 53</span><span class="bl-mr lang-mr">श्लोक 53</span></span>
+  <span><span class="deva verse-first">विलसन्ति महाभोगैर्विशन्ति गिरिगह्वरान्।</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 54</span><span class="bl-mr lang-mr">श्लोक 54</span></span>
+  <span><span class="deva verse-first">श्रोत्रियं देवतां तीर्थमङ्गनां भूपतिं प्रियं।</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 55</span><span class="bl-mr lang-mr">श्लोक 55</span></span>
+  <span><span class="deva verse-first">भृत्यैः पुत्रैः कलत्रैश्च दौहित्रैश्चापि गोत्रजैः।</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 56</span><span class="bl-mr lang-mr">श्लोक 56</span></span>
+  <span><span class="deva verse-first">सन्तुष्टोऽपि न सन्तुष्टः खिन्नोऽपि न च खिद्यते।</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 57</span><span class="bl-mr lang-mr">श्लोक 57</span></span>
+  <span><span class="deva verse-first">कर्तव्यतैव संसारो न तां पश्यन्ति सूरयः।</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 58</span><span class="bl-mr lang-mr">श्लोक 58</span></span>
+  <span><span class="deva verse-first">अकुर्वन्नपि संक्षोभाद् व्यग्रः सर्वत्र मूढधीः।</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 59</span><span class="bl-mr lang-mr">श्लोक 59</span></span>
+  <span><span class="deva verse-first">सुखमास्ते सुखं शेते सुखमायाति याति च।</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 60</span><span class="bl-mr lang-mr">श्लोक 60</span></span>
+  <span><span class="deva verse-first">स्वभावाद्यस्य नैवार्तिर्लोकवद् व्यवहारिणः।</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 61</span><span class="bl-mr lang-mr">श्लोक 61</span></span>
+  <span><span class="deva verse-first">निवृत्तिरपि मूढस्य प्रवृत्ति रुपजायते।</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 62</span><span class="bl-mr lang-mr">श्लोक 62</span></span>
+  <span><span class="deva verse-first">परिग्रहेषु वैराग्यं प्रायो मूढस्य दृश्यते।</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 63</span><span class="bl-mr lang-mr">श्लोक 63</span></span>
+  <span><span class="deva verse-first">भावनाभावनासक्ता दृष्टिर्मूढस्य सर्वदा।</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 64</span><span class="bl-mr lang-mr">श्लोक 64</span></span>
+  <span><span class="deva verse-first">सर्वारंभेषु निष्कामो यश्चरेद् बालवन् मुनिः।</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 65</span><span class="bl-mr lang-mr">श्लोक 65</span></span>
+  <span><span class="deva verse-first">स एव धन्य आत्मज्ञः सर्वभावेषु यः समः।</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 66</span><span class="bl-mr lang-mr">श्लोक 66</span></span>
+  <span><span class="deva verse-first">क्व संसारः क्व चाभासः क्व साध्यं क्व च साधनं।</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 67</span><span class="bl-mr lang-mr">श्लोक 67</span></span>
+  <span><span class="deva verse-first">स जयत्यर्थसंन्यासी पूर्णस्वरसविग्रहः।</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 68</span><span class="bl-mr lang-mr">श्लोक 68</span></span>
+  <span><span class="deva verse-first">बहुनात्र किमुक्तेन ज्ञाततत्त्वो महाशयः।</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 69</span><span class="bl-mr lang-mr">श्लोक 69</span></span>
+  <span><span class="deva verse-first">महदादि जगद्द्वैतं नाममात्रविजृंभितं।</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 70</span><span class="bl-mr lang-mr">श्लोक 70</span></span>
+  <span><span class="deva verse-first">भ्रमभृतमिदं सर्वं किंचिन्नास्तीति निश्चयी।</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 71</span><span class="bl-mr lang-mr">श्लोक 71</span></span>
+  <span><span class="deva verse-first">शुद्धस्फुरणरूपस्य दृश्यभावमपश्यतः।</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 72</span><span class="bl-mr lang-mr">श्लोक 72</span></span>
+  <span><span class="deva verse-first">स्फुरतोऽनन्तरूपेण प्रकृतिं च न पश्यतः।</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 73</span><span class="bl-mr lang-mr">श्लोक 73</span></span>
+  <span><span class="deva verse-first">बुद्धिपर्यन्तसंसारे मायामात्रं विवर्तते।</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 74</span><span class="bl-mr lang-mr">श्लोक 74</span></span>
+  <span><span class="deva verse-first">अक्षयं गतसन्तापमात्मानं पश्यतो मुनेः।</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 75</span><span class="bl-mr lang-mr">श्लोक 75</span></span>
+  <span><span class="deva verse-first">निरोधादीनि कर्माणि जहाति जडधीर्यदि।</span></span>
+</a>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 76</span><span class="bl-mr lang-mr">श्लोक 76</span></span>
+  <span><span class="deva verse-first">मन्दः श्रुत्वापि तद्वस्तु न जहाति विमूढतां।</span></span>
+</a>
+<a class="verse-link" href="verse-77.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 77</span><span class="bl-mr lang-mr">श्लोक 77</span></span>
+  <span><span class="deva verse-first">ज्ञानाद् गलितकर्मा यो लोकदृष्ट्यापि कर्मकृत्।</span></span>
+</a>
+<a class="verse-link" href="verse-78.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 78</span><span class="bl-mr lang-mr">श्लोक 78</span></span>
+  <span><span class="deva verse-first">क्व तमः क्व प्रकाशो वा हानं क्व च न किंचन।</span></span>
+</a>
+<a class="verse-link" href="verse-79.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 79</span><span class="bl-mr lang-mr">श्लोक 79</span></span>
+  <span><span class="deva verse-first">क्व धैर्यं क्व विवेकित्वं क्व निरातंकतापि वा।</span></span>
+</a>
+<a class="verse-link" href="verse-80.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 80</span><span class="bl-mr lang-mr">श्लोक 80</span></span>
+  <span><span class="deva verse-first">न स्वर्गो नैव नरको जीवन्मुक्तिर्न चैव हि।</span></span>
+</a>
+<a class="verse-link" href="verse-81.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 81</span><span class="bl-mr lang-mr">श्लोक 81</span></span>
+  <span><span class="deva verse-first">नैव प्रार्थयते लाभं नालाभेनानुशोचति।</span></span>
+</a>
+<a class="verse-link" href="verse-82.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 82</span><span class="bl-mr lang-mr">श्लोक 82</span></span>
+  <span><span class="deva verse-first">न शान्तं स्तौति निष्कामो न दुष्टमपि निन्दति।</span></span>
+</a>
+<a class="verse-link" href="verse-83.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 83</span><span class="bl-mr lang-mr">श्लोक 83</span></span>
+  <span><span class="deva verse-first">धीरो न द्वेष्टि संसारमात्मानं न दिदृक्षति।</span></span>
+</a>
+<a class="verse-link" href="verse-84.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 84</span><span class="bl-mr lang-mr">श्लोक 84</span></span>
+  <span><span class="deva verse-first">निःस्नेहः पुत्रदारादौ निष्कामो विषयेषु च।</span></span>
+</a>
+<a class="verse-link" href="verse-85.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 85</span><span class="bl-mr lang-mr">श्लोक 85</span></span>
+  <span><span class="deva verse-first">तुष्टिः सर्वत्र धीरस्य यथापतितवर्तिनः।</span></span>
+</a>
+<a class="verse-link" href="verse-86.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 86</span><span class="bl-mr lang-mr">श्लोक 86</span></span>
+  <span><span class="deva verse-first">पततूदेतु वा देहो नास्य चिन्ता महात्मनः।</span></span>
+</a>
+<a class="verse-link" href="verse-87.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 87</span><span class="bl-mr lang-mr">श्लोक 87</span></span>
+  <span><span class="deva verse-first">अकिंचनः कामचारो निर्द्वन्द्वश्छिन्नसंशयः।</span></span>
+</a>
+<a class="verse-link" href="verse-88.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 88</span><span class="bl-mr lang-mr">श्लोक 88</span></span>
+  <span><span class="deva verse-first">निर्ममः शोभते धीरः समलोष्टाश्मकांचनः।</span></span>
+</a>
+<a class="verse-link" href="verse-89.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 89</span><span class="bl-mr lang-mr">श्लोक 89</span></span>
+  <span><span class="deva verse-first">सर्वत्रानवधानस्य न किंचिद् वासना हृदि।</span></span>
+</a>
+<a class="verse-link" href="verse-90.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 90</span><span class="bl-mr lang-mr">श्लोक 90</span></span>
+  <span><span class="deva verse-first">जानन्नपि न जानाति पश्यन्नपि न पश्यति।</span></span>
+</a>
+<a class="verse-link" href="verse-91.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 91</span><span class="bl-mr lang-mr">श्लोक 91</span></span>
+  <span><span class="deva verse-first">भिक्षुर्वा भूपतिर्वापि यो निष्कामः स शोभते।</span></span>
+</a>
+<a class="verse-link" href="verse-92.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 92</span><span class="bl-mr lang-mr">श्लोक 92</span></span>
+  <span><span class="deva verse-first">क्व स्वाच्छन्द्यं क्व संकोचः क्व वा तत्त्वविनिश्चयः।</span></span>
+</a>
+<a class="verse-link" href="verse-93.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 93</span><span class="bl-mr lang-mr">श्लोक 93</span></span>
+  <span><span class="deva verse-first">आत्मविश्रान्तितृप्तेन निराशेन गतार्तिना।</span></span>
+</a>
+<a class="verse-link" href="verse-94.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 94</span><span class="bl-mr lang-mr">श्लोक 94</span></span>
+  <span><span class="deva verse-first">सुप्तोऽपि न सुषुप्तौ च स्वप्नेऽपि शयितो न च।</span></span>
+</a>
+<a class="verse-link" href="verse-95.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 95</span><span class="bl-mr lang-mr">श्लोक 95</span></span>
+  <span><span class="deva verse-first">ज्ञः सचिन्तोऽपि निश्चिन्तः सेन्द्रियोऽपि निरिन्द्रियः।</span></span>
+</a>
+<a class="verse-link" href="verse-96.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 96</span><span class="bl-mr lang-mr">श्लोक 96</span></span>
+  <span><span class="deva verse-first">न सुखी न च वा दुःखी न विरक्तो न संगवान्।</span></span>
+</a>
+<a class="verse-link" href="verse-97.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 97</span><span class="bl-mr lang-mr">श्लोक 97</span></span>
+  <span><span class="deva verse-first">विक्षेपेऽपि न विक्षिप्तः समाधौ न समाधिमान्।</span></span>
+</a>
+<a class="verse-link" href="verse-98.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 98</span><span class="bl-mr lang-mr">श्लोक 98</span></span>
+  <span><span class="deva verse-first">मुक्तो यथास्थितिस्वस्थः कृतकर्तव्यनिर्वृतः।</span></span>
+</a>
+<a class="verse-link" href="verse-99.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 99</span><span class="bl-mr lang-mr">श्लोक 99</span></span>
+  <span><span class="deva verse-first">न प्रीयते वन्द्यमानो निन्द्यमानो न कुप्यति।</span></span>
+</a>
+<a class="verse-link" href="verse-100.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 100</span><span class="bl-mr lang-mr">श्लोक 100</span></span>
+  <span><span class="deva verse-first">न धावति जनाकीर्णं नारण्यं उपशान्तधीः।</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-17/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 17 — The Fruit of Knowledge</div></a><a class="next" href="../adhyaya-19/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 19 — The Pincers of Knowledge</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ तत्सत् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Aṣṭāvakra Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अष्टावक्रगीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ashtavakra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

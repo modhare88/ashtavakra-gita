@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Self-Knowledge 5 — Aṣṭāvakra: “सर्वभूतेषु चात्मानं सर्वभूतानि चात्मनि।” — English and Marathi translation, word-by-word analysis and commentary. Aṣṭāvakra Gītā Study.">
+<title>Adhyāya 3 — Self-Knowledge 5 — Aṣṭāvakra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Aṣṭāvakra</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ तत्सत् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Aṣṭāvakra</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Aṣṭāvakra Gītā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Self-Knowledge</a><span>&rsaquo;</span><span class="here">Verse 5</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></h1>
+<p class="meta">Adhyāya 3 — Self-Knowledge &middot; <span class="deva">तृतीयः अध्यायः</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">सर्वभूतेषु चात्मानं सर्वभूतानि चात्मनि।<br>मुनेर्जानत आश्चर्यं ममत्वमनुवर्तते</div>
+  <div class="verse-iast">sarvabhūteṣu cātmānaṃ sarvabhūtāni cātmani ।<br>munerjānata āścaryaṃ mamatvamanuvartate</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सर्व-भूतेषु च आत्मानम् सर्व-भूतानि च आत्मनि ।<br>मुनेः जानतः आश्चर्यम् ममत्वम् अनुवर्तते</div><div class="vig-iast">sarva-bhūteṣu ca ātmānam sarva-bhūtāni ca ātmani |<br>muneḥ jānataḥ āścaryam mamatvam anuvartate</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">सर्व-भूतेषु च आत्मानम् सर्व-भूतानि च आत्मनि जानतः मुनेः ममत्वम् अनुवर्तते आश्चर्यम् (अस्ति) ।</div><div class="vig-iast">sarva-bhūteṣu ca ātmānam sarva-bhūtāni ca ātmani jānataḥ muneḥ mamatvam anuvartate āścaryam (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>For the sage who knows the Self in all beings and all beings in the Self, it is astonishing that the sense of &#x27;mine&#x27; still persists.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्व भूतांमध्ये आत्म्याला आणि आत्म्यात सर्व भूतांना जाणणाऱ्या मुनीबाबत &#x27;माझेपणा&#x27; अजूनही टिकून राहतो, हे आश्चर्यकारक आहे.</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">pronoun/adjective</span></div>
+  
+  <p class="word-meaning lang-en">all, every</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं खल्विदं ब्रह्म</div>
+    <div class="usage-iast">sarvaṃ khalv idaṃ brahma</div>
+    <div class="usage-meaning lang-en">All this is indeed Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सर्व खरोखर ब्रह्मच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूत</span>
+    <span class="word-iast">bhūta</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (past participle of √bhū substantivized); locative plural and nominative plural in compound sarva-bhūta</span></div>
+  <div class="word-form">In this verse: भूतेषु / भूतानि</div>
+  <p class="word-meaning lang-en">being, creature, element</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूत, प्राणी</p>
+  <div class="word-usage">
+    <div class="deva">सर्वभूतहिते रताः</div>
+    <div class="usage-iast">sarvabhūtahite ratāḥ</div>
+    <div class="usage-meaning lang-en">Delighting in the welfare of all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व प्राण्यांच्या हितात रमणारे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable; copulative particle</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">धर्मश्चार्थश्च</div>
+    <div class="usage-iast">dharmaś cārthaś ca</div>
+    <div class="usage-meaning lang-en">Dharma and wealth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म आणि अर्थ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine; accusative singular and locative singular</span></div>
+  <div class="word-form">In this verse: आत्मानम् / आत्मनि</div>
+  <p class="word-meaning lang-en">the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">सर्वभूतेषु चात्मानम्</div>
+    <div class="usage-iast">sarvabhūteṣu cātmānam</div>
+    <div class="usage-meaning lang-en">And the Self in all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि सर्व भूतांमध्ये आत्मा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुनि</span>
+    <span class="word-iast">muni</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: मुनेः</div>
+  <p class="word-meaning lang-en">sage, silent knower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी, ऋषी</p>
+  <div class="word-usage">
+    <div class="deva">मुनेर्ज्ञानं विशुद्धये</div>
+    <div class="usage-iast">muner jñānaṃ viśuddhaye</div>
+    <div class="usage-meaning lang-en">The sage&#x27;s knowledge is for purification.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनीचे ज्ञान शुद्धीसाठी असते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जानत्</span>
+    <span class="word-iast">jānat</span>
+  </div>
+  <div><span class="word-grammar">present active participle of √jñā (9th class), masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: जानतः</div>
+  <p class="word-meaning lang-en">knowing, the knower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणणारा</p>
+  <div class="word-usage">
+    <div class="deva">जानतः सर्वमात्मेति</div>
+    <div class="usage-iast">jānataḥ sarvam ātmeti</div>
+    <div class="usage-meaning lang-en">Of one who knows all as the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व आत्माच आहे असे जाणणाऱ्याचे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आश्चर्य</span>
+    <span class="word-iast">āścarya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: आश्चर्यम्</div>
+  <p class="word-meaning lang-en">wonder, marvel, astonishing thing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आश्चर्य</p>
+  <div class="word-usage">
+    <div class="deva">आश्चर्यवत्पश्यति</div>
+    <div class="usage-iast">āścaryavat paśyati</div>
+    <div class="usage-meaning lang-en">One sees it as a wonder.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला आश्चर्य म्हणून पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ममत्व</span>
+    <span class="word-iast">mamatva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (mama + tva), nominative singular</span></div>
+  <div class="word-form">In this verse: ममत्वम्</div>
+  <p class="word-meaning lang-en">the sense of &#x27;mine&#x27;, possessiveness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ममत्व, माझेपणा</p>
+  <div class="word-usage">
+    <div class="deva">ममत्वं बन्धकारणम्</div>
+    <div class="usage-iast">mamatvaṃ bandhakāraṇam</div>
+    <div class="usage-meaning lang-en">Possessiveness is the cause of bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ममत्व हेच बंधाचे कारण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुवर्तते</span>
+    <span class="word-iast">anuvartate</span>
+  </div>
+  <div><span class="word-grammar">verb, root √vṛt with anu, 1st class, ātmanepada, present 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">follows, continues, persists</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चालू राहते, टिकून राहते</p>
+  <div class="word-usage">
+    <div class="deva">ममत्वमनुवर्तते</div>
+    <div class="usage-iast">mamatvam anuvartate</div>
+    <div class="usage-meaning lang-en">Possessiveness persists.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ममत्व टिकून राहते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>&#x27;Mine&#x27; needs an &#x27;other&#x27; to stand against; where all is seen as the Self, possession becomes grammatically impossible. If mamatva lingers, the vision is incomplete — the verse is a rebuke to Vedānta that has reached the head but not dissolved the heart&#x27;s clinging.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;माझे&#x27; यासाठी &#x27;परके&#x27; लागते; जेथे सर्व आत्माच दिसतो तेथे मालकी व्याकरणदृष्ट्याच अशक्य होते. ममत्व टिकून राहिले तर दर्शन अपूर्ण आहे — डोक्यापर्यंत पोहोचलेल्या पण हृदयाची चिकटवृत्ती न विरघळवणाऱ्या वेदान्ताला हा श्लोक फटकारतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Śaṅkara</div><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Mine&#x27; is the seed of saṃsāra and presupposes duality — a possessor apart from the possessed. For the knower in whom all beings are the Self, there is no second thing to call &#x27;mine&#x27;; the persistence of the word proves the persistence of the error.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;माझे&#x27; हे संसाराचे बीज आहे आणि द्वैत गृहीत धरते — मालक हा मालमत्तेपासून वेगळा. ज्याच्यात सर्व भूतं आत्माच आहेत अशा ज्ञान्यासाठी &#x27;माझे&#x27; म्हणण्याजोगी दुसरी वस्तूच नाही; शब्दाचे टिकणे हेच चुकीचे टिकणे सिद्ध करते.</p></div></div><div class="commentary"><div class="src">Sureśvara</div><div class="lang-en"><div class="trans-label">English</div><p>Cognition must match conduct: the knower&#x27;s life is the commentary on his knowledge. Lingering possessiveness is not a small fault but a confession — it announces that adhyāsa, supposedly negated, is still operating under a new name.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञान आचरणाशी जुळले पाहिजे: ज्ञान्याचे जीवन हेच त्याच्या ज्ञानाचे भाष्य आहे. टिकून राहणारा ममत्व हा लहान दोष नसून कबुलीजबाब आहे — तो जाहीर करतो की नाकारलेला अध्यास अजूनही नव्या नावाने कार्यरत आहे.</p></div></div><div class="commentary"><div class="src">Swami Vivekananda</div><div class="lang-en"><div class="trans-label">English</div><p>Meum and tuum are the root of all quarrel and all misery. See every being as the Self and ownership becomes meaningless — you cannot steal from yourself, cannot hoard against yourself. The sage&#x27;s wonder here is really our indictment.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;माझे&#x27; आणि &#x27;तुझे&#x27; हेच सर्व भांडणांचे आणि दुःखांचे मूळ आहे. प्रत्येक प्राण्याला आत्मा म्हणून पाहा म्हणजे मालकी निरर्थक होते — स्वतःकडून चोरता येत नाही, स्वतःविरुद्ध साठवता येत नाही. इथले ऋषीचे आश्चर्य खरोखर आपल्यावरचा आरोप आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-4.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 4</div></a><a class="next" href="verse-6.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 6</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ तत्सत् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Aṣṭāvakra Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अष्टावक्रगीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ashtavakra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

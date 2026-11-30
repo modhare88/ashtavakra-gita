@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aṣṭāvakra Gītā — Aṣṭāvakra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Aṣṭāvakra</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ तत्सत् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Aṣṭāvakra</a><span>&rsaquo;</span>
+  <a class="crumb" href="../../index.html#prakarana">Prakaraṇa — Independent Treatises</a><span>&rsaquo;</span>
+  <span class="here">Aṣṭāvakra Gītā</span>
+</div>
+<h1><span class="bl-en lang-en">Aṣṭāvakra Gītā</span><span class="bl-mr lang-mr">अष्टावक्रगीता</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">अष्टावक्रगीता</div>
+<p class="meta"><span class="bl-en lang-en">The song of Aṣṭāvakra — a dialogue on liberation between King Janaka and the sage Aṣṭāvakra</span><span class="bl-mr lang-mr">अष्टावक्रांचे गीत — राजा जनक आणि मुनी अष्टावक्र यांच्यातील मोक्षावरील संवाद</span> &middot; <span class="bl-en lang-en">20 parts</span><span class="bl-mr lang-mr">20 विभाग</span> &middot; <span class="bl-en lang-en">298 verses</span><span class="bl-mr lang-mr">298 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Aṣṭāvakra Gītā — &#x27;the song of Aṣṭāvakra&#x27; — is a dialogue between King Janaka of Videha and the sage Aṣṭāvakra, and one of the most radical statements of Advaita Vedānta: you are already the one pure conscious Self; bondage is only the mind&#x27;s imagining. Note on the text: it is traditionally ascribed to the sage Aṣṭāvakra himself, but modern scholarship dates the work uncertainly, commonly placing it somewhere between the 8th and 14th centuries CE. The Sanskrit text here follows Sanskrit Wikisource, verified verse by verse (298 verses in 20 adhyāyas); the analysis — translations, grammar, and commentary — is the work of this library, with traditional insights paraphrased, never quoted.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अष्टावक्रगीता — &#x27;अष्टावक्रांचे गीत&#x27; — हा विदेहाचा राजा जनक आणि मुनी अष्टावक्र यांच्यातील संवाद आहे, आणि अद्वैत वेदान्ताचे सर्वांत क्रांतिकारी विधान: तुम्ही आधीच एक शुद्ध चैतन्यरूप आत्मा आहात; बंधन हे केवळ मनाची कल्पना आहे. ग्रंथाविषयी नोंद: परंपरेनुसार हा ग्रंथ स्वतः मुनी अष्टावक्रांचाच मानला जातो, पण आधुनिक विद्वान त्याचा काळ अनिश्चित मानतात — साधारणतः इसवी सनाच्या 8व्या ते 14व्या शतकादरम्यानचा. येथील संस्कृत पाठ संस्कृत विकिस्रोताचा आहे, श्लोकाश्लोक तपासलेला (20 अध्यायांत 298 श्लोक); विश्लेषण — अनुवाद, व्याकरण आणि समीक्षा — या ग्रंथालयाचे स्वतःचे कार्य आहे, पारंपरिक मते स्वतःच्या शब्दांत मांडलेली, कधीही शब्दशः उद्धृत न केलेली.</p></div>
+<h2><span class="bl-en lang-en">Parts</span><span class="bl-mr lang-mr">विभाग</span></h2>
+
+<a class="ch-card" href="adhyaya-01/index.html">
+  <h3>Adhyāya 1 — Janaka&#x27;s Questions</h3>
+  <div class="deva">प्रथमः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">Janaka&#x27;s Questions</span><span class="bl-mr lang-mr">जनकाचे प्रश्न</span> &middot; <span class="bl-en lang-en">20 verses</span><span class="bl-mr lang-mr">20 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The dialogue opens — Janaka&#x27;s questions and Aṣṭāvakra&#x27;s first instruction.</span><span class="bl-mr lang-mr">संवादाची सुरुवात — जनकाचे प्रश्न आणि अष्टावक्रांचा पहिला उपदेश.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-02/index.html">
+  <h3>Adhyāya 2 — The Self as Pure Consciousness</h3>
+  <div class="deva">द्वितीयः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">The Self as Pure Consciousness</span><span class="bl-mr lang-mr">शुद्ध चैतन्यरूप आत्मा</span> &middot; <span class="bl-en lang-en">25 verses</span><span class="bl-mr lang-mr">25 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Janaka&#x27;s rapturous declaration: &#x27;I am pure awareness, the infinite ocean.&#x27;</span><span class="bl-mr lang-mr">जनकाची आनंदोद्गारपूर्ण घोषणा: &#x27;मी शुद्ध बोध आहे, अनंत सागर आहे.&#x27;</span></p>
+</a>
+<a class="ch-card" href="adhyaya-03/index.html">
+  <h3>Adhyāya 3 — Self-Knowledge</h3>
+  <div class="deva">तृतीयः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">Self-Knowledge</span><span class="bl-mr lang-mr">आत्मज्ञान</span> &middot; <span class="bl-en lang-en">14 verses</span><span class="bl-mr lang-mr">14 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Know the one imperishable Self — and stand beyond all pairs.</span><span class="bl-mr lang-mr">एक अविनाशी आत्मा जाणा — आणि सर्व द्वंद्वांच्या पलीकडे उभे राहा.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-04/index.html">
+  <h3>Adhyāya 4 — The Wise One at Play</h3>
+  <div class="deva">चतुर्थः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">The Wise One at Play</span><span class="bl-mr lang-mr">लीलेत रमणारा ज्ञानी</span> &middot; <span class="bl-en lang-en">6 verses</span><span class="bl-mr lang-mr">6 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The steadfast knower sports in the world, untouched by it.</span><span class="bl-mr lang-mr">धीर ज्ञानी जगात खेळतो, पण त्याला स्पर्शही होत नाही.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-05/index.html">
+  <h3>Adhyāya 5 — You Are Already Free</h3>
+  <div class="deva">पञ्चमः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">You Are Already Free</span><span class="bl-mr lang-mr">तू आधीच मुक्त आहेस</span> &middot; <span class="bl-en lang-en">4 verses</span><span class="bl-mr lang-mr">4 श्लोक</span></p>
+  <p><span class="bl-en lang-en">No contact, no bondage — recognize the freedom already present.</span><span class="bl-mr lang-mr">संपर्क नाही, बंधन नाही — आधीच असलेली मुक्ती ओळखा.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-06/index.html">
+  <h3>Adhyāya 6 — Vast as Space</h3>
+  <div class="deva">षष्ठः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">Vast as Space</span><span class="bl-mr lang-mr">आकाशासारखा विशाल</span> &middot; <span class="bl-en lang-en">4 verses</span><span class="bl-mr lang-mr">4 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Infinite as space — the Self in all beings, all beings in the Self.</span><span class="bl-mr lang-mr">आकाशासारखा अनंत — सर्व भूतांत आत्मा, आत्म्यात सर्व भूते.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-07/index.html">
+  <h3>Adhyāya 7 — Janaka&#x27;s Song of Realization</h3>
+  <div class="deva">सप्तमः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">Janaka&#x27;s Song of Realization</span><span class="bl-mr lang-mr">जनकाचे अनुभूतीगीत</span> &middot; <span class="bl-en lang-en">5 verses</span><span class="bl-mr lang-mr">5 श्लोक</span></p>
+  <p><span class="bl-en lang-en">&#x27;I am pure consciousness alone; the world is a magic show.&#x27;</span><span class="bl-mr lang-mr">&#x27;मी केवळ शुद्ध चैतन्य आहे; जग हे इंद्रजाल आहे.&#x27;</span></p>
+</a>
+<a class="ch-card" href="adhyaya-08/index.html">
+  <h3>Adhyāya 8 — Bondage and Liberation</h3>
+  <div class="deva">अष्टमः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">Bondage and Liberation</span><span class="bl-mr lang-mr">बंधन आणि मुक्ती</span> &middot; <span class="bl-en lang-en">4 verses</span><span class="bl-mr lang-mr">4 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Bondage is the desiring mind; liberation, its absence.</span><span class="bl-mr lang-mr">बंधन म्हणजे इच्छा करणारे मन; मुक्ती म्हणजे त्याचा अभाव.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-09/index.html">
+  <h3>Adhyāya 9 — Detachment from the Pairs</h3>
+  <div class="deva">नवमः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">Detachment from the Pairs</span><span class="bl-mr lang-mr">द्वंद्वांपासून अलिप्तता</span> &middot; <span class="bl-en lang-en">8 verses</span><span class="bl-mr lang-mr">8 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Desires alone are the world — abandon them all.</span><span class="bl-mr lang-mr">वासनाच संसार आहेत — त्या सर्व सोडा.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-10/index.html">
+  <h3>Adhyāya 10 — Renouncing Desire</h3>
+  <div class="deva">दशमः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">Renouncing Desire</span><span class="bl-mr lang-mr">कामनेचा त्याग</span> &middot; <span class="bl-en lang-en">8 verses</span><span class="bl-mr lang-mr">8 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Abandon desire the enemy — count the cost of endless striving.</span><span class="bl-mr lang-mr">शत्रू असलेल्या कामनेचा त्याग करा — अंतहीन धडपडीची किंमत मोजा.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-11/index.html">
+  <h3>Adhyāya 11 — The Knower Beyond Change</h3>
+  <div class="deva">एकादशः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">The Knower Beyond Change</span><span class="bl-mr lang-mr">परिवर्तनापलीकडचा ज्ञानी</span> &middot; <span class="bl-en lang-en">8 verses</span><span class="bl-mr lang-mr">8 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Certain of nature&#x27;s course — unmoved, wondering at nothing.</span><span class="bl-mr lang-mr">प्रकृतीच्या गतीविषयी निश्चयी — अढळ, कशाचेही आश्चर्य न करणारा.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-12/index.html">
+  <h3>Adhyāya 12 — The Stages of Stillness</h3>
+  <div class="deva">द्वादशः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">The Stages of Stillness</span><span class="bl-mr lang-mr">स्थिरतेच्या पायऱ्या</span> &middot; <span class="bl-en lang-en">8 verses</span><span class="bl-mr lang-mr">8 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The seeker&#x27;s progressive stilling — body, speech, thought — to rest.</span><span class="bl-mr lang-mr">साधकाची क्रमशः स्थिरता — शरीर, वाणी, विचार — विश्रांतीकडे.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-13/index.html">
+  <h3>Adhyāya 13 — The Peace of Having Nothing</h3>
+  <div class="deva">त्रयोदशः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">The Peace of Having Nothing</span><span class="bl-mr lang-mr">काहीही नसण्याची शांती</span> &middot; <span class="bl-en lang-en">7 verses</span><span class="bl-mr lang-mr">7 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The well-being of having nothing — bliss of the Self alone.</span><span class="bl-mr lang-mr">काहीही नसण्याचे कल्याण — केवळ आत्म्याचा आनंद.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-14/index.html">
+  <h3>Adhyāya 14 — The Empty Mind</h3>
+  <div class="deva">चतुर्दशः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">The Empty Mind</span><span class="bl-mr lang-mr">शून्य मन</span> &middot; <span class="bl-en lang-en">4 verses</span><span class="bl-mr lang-mr">4 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Empty within by nature, free without — action without clinging.</span><span class="bl-mr lang-mr">स्वभावतः आतून शून्य, बाहेरून मुक्त — आसक्तीविना कर्म.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-15/index.html">
+  <h3>Adhyāya 15 — Instruction According to Truth</h3>
+  <div class="deva">पञ्चदशः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">Instruction According to Truth</span><span class="bl-mr lang-mr">यथार्थ उपदेश</span> &middot; <span class="bl-en lang-en">20 verses</span><span class="bl-mr lang-mr">20 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Fulfilled by truth itself — abandon even meditation.</span><span class="bl-mr lang-mr">सत्याचेच समाधान — ध्यानसुद्धा सोडा.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-16/index.html">
+  <h3>Adhyāya 16 — Beyond the Scriptures</h3>
+  <div class="deva">षोडशः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">Beyond the Scriptures</span><span class="bl-mr lang-mr">शास्त्रांच्या पलीकडे</span> &middot; <span class="bl-en lang-en">11 verses</span><span class="bl-mr lang-mr">11 श्लोक</span></p>
+  <p><span class="bl-en lang-en">Hear the scriptures, then forget them — no teacher gives the Self.</span><span class="bl-mr lang-mr">शास्त्रे ऐका, मग विसरा — आत्मा कोणताही गुरू देत नाही.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-17/index.html">
+  <h3>Adhyāya 17 — The Fruit of Knowledge</h3>
+  <div class="deva">सप्तदशः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">The Fruit of Knowledge</span><span class="bl-mr lang-mr">ज्ञानाचे फळ</span> &middot; <span class="bl-en lang-en">20 verses</span><span class="bl-mr lang-mr">20 श्लोक</span></p>
+  <p><span class="bl-en lang-en">He who has won the fruit of knowledge — beyond mind&#x27;s delusion.</span><span class="bl-mr lang-mr">ज्याने ज्ञानाचे फळ मिळवले — मनाच्या मोहापलीकडे.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-18/index.html">
+  <h3>Adhyāya 18 — The Hundred Verses on the Knower</h3>
+  <div class="deva">अष्टादशः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">The Hundred Verses on the Knower</span><span class="bl-mr lang-mr">ज्ञान्यावरील शंभर श्लोक</span> &middot; <span class="bl-en lang-en">100 verses</span><span class="bl-mr lang-mr">100 श्लोक</span></p>
+  <p><span class="bl-en lang-en">One hundred verses on the liberated knower — the heart of the Gītā.</span><span class="bl-mr lang-mr">मुक्त ज्ञान्यावर शंभर श्लोक — गीतेचे हृदय.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-19/index.html">
+  <h3>Adhyāya 19 — The Pincers of Knowledge</h3>
+  <div class="deva">एकोनविंशः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">The Pincers of Knowledge</span><span class="bl-mr lang-mr">ज्ञानाची सणसणी</span> &middot; <span class="bl-en lang-en">8 verses</span><span class="bl-mr lang-mr">8 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The pincers of truth draw out sorrow — beyond trivarga and yoga.</span><span class="bl-mr lang-mr">सत्याची सणसणी दुःख उपसते — त्रिवर्ग आणि योगापलीकडे.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-20/index.html">
+  <h3>Adhyāya 20 — Where Are the Elements?</h3>
+  <div class="deva">विंशः अध्यायः</div>
+  <p class="meta"><span class="bl-en lang-en">Where Are the Elements?</span><span class="bl-mr lang-mr">भूते कुठे आहेत?</span> &middot; <span class="bl-en lang-en">14 verses</span><span class="bl-mr lang-mr">14 श्लोक</span></p>
+  <p><span class="bl-en lang-en">The final dissolution — where is one, where two?</span><span class="bl-mr lang-mr">अंतिम विलय — एक कुठे, दोन कुठे?</span></p>
+</a>
+<div class="pagenav"><a href="../../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></div></a><a class="next" href="../../index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ तत्सत् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Aṣṭāvakra Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अष्टावक्रगीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ashtavakra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

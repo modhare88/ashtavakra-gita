@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 20 — Where Are the Elements? 6 — Aṣṭāvakra: “क्व लोकं क्व मुमुक्षुर्वा क्व योगी ज्ञानवान् क्व वा।” — English and Marathi translation, word-by-word analysis and commentary. Aṣṭāvakra Gītā Study.">
+<title>Adhyāya 20 — Where Are the Elements? 6 — Aṣṭāvakra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Aṣṭāvakra</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ तत्सत् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Aṣṭāvakra</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Aṣṭāvakra Gītā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 20 — Where Are the Elements?</a><span>&rsaquo;</span><span class="here">Verse 6</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></h1>
+<p class="meta">Adhyāya 20 — Where Are the Elements? &middot; <span class="deva">विंशः अध्यायः</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">क्व लोकं क्व मुमुक्षुर्वा क्व योगी ज्ञानवान् क्व वा।<br>क्व बद्धः क्व च वा मुक्तः स्वस्वरूपेऽहमद्वये</div>
+  <div class="verse-iast">kva lokaṃ kva mumukṣurvā kva yogī jñānavān kva vā ।<br>kva baddhaḥ kva ca vā muktaḥ svasvarūpe&#x27;hamadvaye</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">क्व लोकम् क्व मुमुक्षुः वा क्व योगी ज्ञानवान् क्व वा ।<br>क्व बद्धः क्व च वा मुक्तः स्वस्वरूपे अहम् अद्वये ।</div><div class="vig-iast">kva lokam kva mumukṣuḥ vā kva yogī jñānavān kva vā | kva baddhaḥ kva ca vā muktaḥ svasvarūpe aham advaye |</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">स्वस्वरूपे अहम् अद्वये लोकम् क्व मुमुक्षुः क्व वा योगी क्व ज्ञानवान् क्व वा बद्धः क्व मुक्तः क्व च वा (अस्ति) ।</div><div class="vig-iast">svasvarūpe aham advaye lokam kva mumukṣuḥ kva vā yogī kva jñānavān kva vā baddhaḥ kva muktaḥ kva ca vā (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Where is the world? Where is the seeker of liberation? Where is the yogi, where the knower? Where is the bound one, where the liberated — in my own non-dual Self?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>लोक कुठे? मुमुक्षू कुठे? योगी कुठे, ज्ञानी कुठे? बद्ध कुठे, मुक्त कुठे? — माझ्या स्वतःच्या अद्वय स्वरूपात.</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोक</span>
+    <span class="word-iast">loka</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular (used adverbially: &#x27;where, in the world?&#x27;)</span></div>
+  <div class="word-form">In this verse: लोकं</div>
+  <p class="word-meaning lang-en">the world; people</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोक, जग</p>
+  <div class="word-usage">
+    <div class="deva">लोकाः कर्मणि रज्यन्ते।</div>
+    <div class="usage-iast">lokāḥ karmaṇi rajyante।</div>
+    <div class="usage-meaning lang-en">People are attached to action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोक कर्मात आसक्त होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुमुक्षु</span>
+    <span class="word-iast">mumukṣu</span>
+  </div>
+  <div><span class="word-grammar">desiderative adjective/noun (root √muc, desiderative stem + -u), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: मुमुक्षुः (मुमुक्षुर्वा)</div>
+  <p class="word-meaning lang-en">one who desires liberation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुमुक्षू; मोक्षाची इच्छा करणारा</p>
+  <div class="word-usage">
+    <div class="deva">मुमुक्षूणां ज्ञानं परमं साधनम्।</div>
+    <div class="usage-iast">mumukṣūṇāṃ jñānaṃ paramaṃ sādhanam।</div>
+    <div class="usage-meaning lang-en">For seekers of liberation, knowledge is the supreme means.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुमुक्षूंसाठी ज्ञान हेच परम साधन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योगिन्</span>
+    <span class="word-iast">yogin</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: योगी</div>
+  <p class="word-meaning lang-en">yogi, practitioner of yoga</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी</p>
+  <div class="word-usage">
+    <div class="deva">योगी युञ्जीत सततम्।</div>
+    <div class="usage-iast">yogī yuñjīta satatam।</div>
+    <div class="usage-meaning lang-en">The yogi should ever engage in practice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्याने सतत साधना करावी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानवत्</span>
+    <span class="word-iast">jñānavat</span>
+  </div>
+  <div><span class="word-grammar">adjective (jñāna + -vat possessive suffix), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: ज्ञानवान्</div>
+  <p class="word-meaning lang-en">possessed of knowledge, a knower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी, ज्ञानवान</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानवान् मामुपासते।</div>
+    <div class="usage-iast">jñānavān māmupāsate।</div>
+    <div class="usage-meaning lang-en">The knower worships me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी माझी उपासना करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बद्ध</span>
+    <span class="word-iast">baddha</span>
+  </div>
+  <div><span class="word-grammar">past passive participle (root √bandh), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: बद्धः</div>
+  <p class="word-meaning lang-en">bound</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बद्ध</p>
+  <div class="word-usage">
+    <div class="deva">बद्धो जीवः संसारे भ्रमति।</div>
+    <div class="usage-iast">baddho jīvaḥ saṃsāre bhramati।</div>
+    <div class="usage-meaning lang-en">The bound soul wanders in saṃsāra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बद्ध जीव संसारात भटकतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुक्त</span>
+    <span class="word-iast">mukta</span>
+  </div>
+  <div><span class="word-grammar">past passive participle (root √muc), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: मुक्तः</div>
+  <p class="word-meaning lang-en">liberated, freed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्त</p>
+  <div class="word-usage">
+    <div class="deva">मुक्तः शोकेन न बाध्यते।</div>
+    <div class="usage-iast">muktaḥ śokena na bādhyate।</div>
+    <div class="usage-meaning lang-en">The liberated one is not afflicted by grief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्त शोकाने पीडित होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वस्वरूप</span>
+    <span class="word-iast">svasvarūpa</span>
+  </div>
+  <div><span class="word-grammar">compound noun (sva + svarūpa), neuter, locative singular</span></div>
+  <div class="word-form">In this verse: स्वस्वरूपे</div>
+  <p class="word-meaning lang-en">one&#x27;s own true nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःचे स्वरूप</p>
+  <div class="word-usage">
+    <div class="deva">स्वस्वरूपे स्थितिः सुखम्।</div>
+    <div class="usage-iast">svasvarūpe sthitiḥ sukham।</div>
+    <div class="usage-meaning lang-en">Abiding in one&#x27;s own nature is happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वस्वरूपात स्थिती हेच सुख आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun (root asmad), nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं साक्षी केवलः।</div>
+    <div class="usage-iast">ahaṃ sākṣī kevalaḥ।</div>
+    <div class="usage-meaning lang-en">I am the witness alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी केवळ साक्षी आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अद्वय</span>
+    <span class="word-iast">advaya</span>
+  </div>
+  <div><span class="word-grammar">adjective, compound (a + dvaya), neuter, locative singular</span></div>
+  <div class="word-form">In this verse: अद्वये</div>
+  <p class="word-meaning lang-en">non-dual, without a second</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वय, अद्वितीय</p>
+  <div class="word-usage">
+    <div class="deva">आत्माद्वयो निरञ्जनः।</div>
+    <div class="usage-iast">ātmādvayo nirañjanaḥ।</div>
+    <div class="usage-meaning lang-en">The Self is non-dual and stainless.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा अद्वय आणि निरंजन आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The whole cast of the spiritual drama is dismissed: the world, the seeker, the yogi, the knower, the bound, the liberated. Every role requires a second — someone to seek, something to attain. In the non-dual Self there are no roles, no audience, no stage. Even &#x27;I&#x27; here is not a person but the bare non-dual being in which all persons were imagined.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आध्यात्मिक नाटकातील संपूर्ण पात्रवर्ग बरखास्त केला जातो: लोक, मुमुक्षू, योगी, ज्ञानी, बद्ध, मुक्त. प्रत्येक भूमिकेसाठी दुसरे लागते — शोधणारा कुणीतरी, प्राप्त करण्यासारखे काहीतरी. अद्वय आत्म्यात भूमिका नाहीत, प्रेक्षक नाहीत, रंगमंच नाही. येथील &#x27;मी&#x27;ही व्यक्ती नसून केवळ अद्वय सत्ता आहे, ज्यात सर्व व्यक्ती कल्पिल्या गेल्या होत्या.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ramana Maharshi</div><div class="lang-en"><div class="trans-label">English</div><p>The seeker, the sought, and the seeking are one movement of the mind. When the mind subsides into the Self, there is no one left to be bound and no one to be freed — the entire biography of the soul is seen as a story told to no one.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>साधक, साध्य आणि साधना ही मनाची एकच हालचाल आहे. जेव्हा मन आत्म्यात विरते तेव्हा बद्ध होणारा कुणी उरत नाही आणि मुक्त होणाराही कुणी नाही — आत्म्याची संपूर्ण जीवनकथा ही कुणालाच न सांगितलेली गोष्ट म्हणून दिसते.</p></div></div><div class="commentary"><div class="src">Swami Nityasvarupananda</div><div class="lang-en"><div class="trans-label">English</div><p>The yogi and the jñāni are the two heroes of the spiritual path, and both are let go here. Method and attainment belong to duality; the non-dual Self was never a practitioner and never became perfected — it simply is.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>योगी आणि ज्ञानी हे आध्यात्मिक मार्गाचे दोन नायक आहेत आणि दोघांनाही येथे सोडले जाते. पद्धत आणि प्राप्ती द्वैताची आहेत; अद्वय आत्मा कधीच साधक नव्हता आणि कधीच सिद्ध झाला नाही — तो केवळ आहे.</p></div></div><div class="commentary"><div class="src">Sureśvara</div><div class="lang-en"><div class="trans-label">English</div><p>&#x27;In my own non-dual Self&#x27; — the &#x27;my&#x27; does not mark possession by an individual but the Self&#x27;s own self-evidence. Where there is no second, the very distinction between the liberated and the bound, the knower and the ignorant, has no ground to stand on.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;माझ्या स्वतःच्या अद्वय स्वरूपात&#x27; — येथील &#x27;माझे&#x27; हे व्यक्तीची मालकी दर्शवत नाही तर आत्म्याची स्वतःची स्वयंसिद्धता दर्शवते. जेथे दुसरे नाही तेथे मुक्त-बद्ध, ज्ञानी-अज्ञानी या भेदालाच उभे राहण्यासाठी आधार नाही.</p></div></div>
+
+<div class="pagenav"><a href="verse-5.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 5</div></a><a class="next" href="verse-7.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 7</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ तत्सत् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Aṣṭāvakra Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अष्टावक्रगीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ashtavakra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

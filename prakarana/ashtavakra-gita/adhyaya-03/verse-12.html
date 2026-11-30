@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Self-Knowledge 12 — Aṣṭāvakra: “निःस्पृहं मानसं यस्य नैराश्येऽपि महात्मनः।” — English and Marathi translation, word-by-word analysis and commentary. Aṣṭāvakra Gītā Study.">
+<title>Adhyāya 3 — Self-Knowledge 12 — Aṣṭāvakra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Aṣṭāvakra</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ तत्सत् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Aṣṭāvakra</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Aṣṭāvakra Gītā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Self-Knowledge</a><span>&rsaquo;</span><span class="here">Verse 12</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 12</span><span class="bl-mr lang-mr">श्लोक 12</span></h1>
+<p class="meta">Adhyāya 3 — Self-Knowledge &middot; <span class="deva">तृतीयः अध्यायः</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">निःस्पृहं मानसं यस्य नैराश्येऽपि महात्मनः।<br>तस्यात्मज्ञानतृप्तस्य तुलना केन जायते</div>
+  <div class="verse-iast">niḥspṛhaṃ mānasaṃ yasya nairāśye&#x27;pi mahātmanaḥ ।<br>tasyātmajñānatṛptasya tulanā kena jāyate</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">निः-स्पृहम् मानसम् यस्य नैराश्ये अपि महा-आत्मनः ।<br>तस्य आत्म-ज्ञान-तृप्तस्य तुलना केन जायते</div><div class="vig-iast">niḥ-spṛham mānasam yasya nairāśye api mahā-ātmanaḥ |<br>tasya ātma-jñāna-tṛptasya tulanā kena jāyate</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यस्य मानसम् निः-स्पृहम् (अस्ति) महा-आत्मनः नैराश्ये अपि तस्य आत्म-ज्ञान-तृप्तस्य तुलना केन जायते ।</div><div class="vig-iast">yasya mānasam niḥ-spṛham (asti) mahā-ātmanaḥ nairāśye api tasya ātma-jñāna-tṛptasya tulanā kena jāyate ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>He whose mind is free from craving — the great-souled one, even when every expectation is abandoned — satiated with Self-knowledge: with what can he be compared?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्याचे मन निःस्पृह आहे — सर्व अपेक्षा सुटल्या तरीही महात्मा — आत्मज्ञानाने तृप्त झालेल्याची तुलना कशाशी होईल?</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निःस्पृह</span>
+    <span class="word-iast">niḥspṛha</span>
+  </div>
+  <div><span class="word-grammar">adjective (nis + spṛhā), neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: निःस्पृहम्</div>
+  <p class="word-meaning lang-en">free from craving, desireless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निःस्पृह, इच्छारहित</p>
+  <div class="word-usage">
+    <div class="deva">निःस्पृहं मानसं यस्य</div>
+    <div class="usage-iast">niḥspṛhaṃ mānasaṃ yasya</div>
+    <div class="usage-meaning lang-en">He whose mind is free from craving.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे मन निःस्पृह आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मानस</span>
+    <span class="word-iast">mānasa</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: मानसम्</div>
+  <p class="word-meaning lang-en">mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मानसं निःस्पृहं कुरु</div>
+    <div class="usage-iast">mānasaṃ niḥspṛhaṃ kuru</div>
+    <div class="usage-meaning lang-en">Make the mind free from craving.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन निःस्पृह कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यस्य</span>
+    <span class="word-iast">yasya</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun (base yad), masculine/neuter, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of whom, whose</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे</p>
+  <div class="word-usage">
+    <div class="deva">यस्य मानसं शुद्धम्</div>
+    <div class="usage-iast">yasya mānasaṃ śuddham</div>
+    <div class="usage-meaning lang-en">He whose mind is pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे मन शुद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नैराश्य</span>
+    <span class="word-iast">nairāśya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (nirāśa + ṣyañ), locative singular</span></div>
+  <div class="word-form">In this verse: नैराश्ये</div>
+  <p class="word-meaning lang-en">absence of expectation, freedom from hope</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निराशा (अपेक्षेचा अभाव)</p>
+  <div class="word-usage">
+    <div class="deva">नैराश्ये परमं सुखम्</div>
+    <div class="usage-iast">nairāśye paramaṃ sukham</div>
+    <div class="usage-meaning lang-en">In freedom from expectation lies supreme happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपेक्षाअभावात परम सुख आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महात्मन्</span>
+    <span class="word-iast">mahātman</span>
+  </div>
+  <div><span class="word-grammar">compound (mahā + ātman), masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: महात्मनः</div>
+  <p class="word-meaning lang-en">great-souled one</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महात्मा</p>
+  <div class="word-usage">
+    <div class="deva">महात्मनो मानसं शान्तम्</div>
+    <div class="usage-iast">mahātmano mānasaṃ śāntam</div>
+    <div class="usage-meaning lang-en">The great-souled one&#x27;s mind is peaceful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महात्म्याचे मन शांत असते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तृप्त</span>
+    <span class="word-iast">tṛpta</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of √tṛp, adjective</span></div>
+  
+  <p class="word-meaning lang-en">satiated, contented</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तृप्त</p>
+  <div class="word-usage">
+    <div class="deva">आत्मज्ञानेन तृप्तः</div>
+    <div class="usage-iast">ātmajñānena tṛptaḥ</div>
+    <div class="usage-meaning lang-en">Satiated with Self-knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मज्ञानाने तृप्त.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मज्ञानतृप्त</span>
+    <span class="word-iast">ātmajñānatṛpta</span>
+  </div>
+  <div><span class="word-grammar">compound, masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: आत्मज्ञानतृप्तस्य</div>
+  <p class="word-meaning lang-en">satiated by Self-knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मज्ञानाने तृप्त झालेला</p>
+  <div class="word-usage">
+    <div class="deva">आत्मज्ञानतृप्तस्य का तुलना</div>
+    <div class="usage-iast">ātmajñānatṛptasya kā tulanā</div>
+    <div class="usage-meaning lang-en">What comparison is there for one satiated by Self-knowledge?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मज्ञानतृप्ताची तुलना कशाशी?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तुलना</span>
+    <span class="word-iast">tulanā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: तुलना</div>
+  <p class="word-meaning lang-en">comparison, likeness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुलना</p>
+  <div class="word-usage">
+    <div class="deva">तस्य तुलना केन जायते</div>
+    <div class="usage-iast">tasya tulanā kena jāyate</div>
+    <div class="usage-meaning lang-en">With whom can his comparison be?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याची तुलना कुणाशी होईल?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">केन</span>
+    <span class="word-iast">kena</span>
+  </div>
+  <div><span class="word-grammar">interrogative pronoun (base kim), masculine/neuter, instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">by whom, with what</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुणाकडून, कशाशी</p>
+  <div class="word-usage">
+    <div class="deva">केन तुल्यो महात्मा</div>
+    <div class="usage-iast">kena tulyo mahātmā</div>
+    <div class="usage-meaning lang-en">With what is the great soul comparable?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महात्मा कशाशी तुलनीय आहे?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जायते</span>
+    <span class="word-iast">jāyate</span>
+  </div>
+  <div><span class="word-grammar">verb, root √jan, 4th class, ātmanepada, present 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">is born, comes into being, is possible</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होते, उत्पन्न होते</p>
+  <div class="word-usage">
+    <div class="deva">तुलना केन जायते</div>
+    <div class="usage-iast">tulanā kena jāyate</div>
+    <div class="usage-meaning lang-en">How can there be comparison?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुलना कशी होईल?</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Worldly greatness is measured by comparison, but comparison needs a second and a scale — both of which desire supplies. The sage wants nothing, not even the subtlest hope of gain; his contentment in the Self is a fullness the world&#x27;s measures cannot reach. Incomparability is not arrogance but the logical outcome of non-duality.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जागतिक महानता तुलनेने मोजली जाते, पण तुलनेला दुसरे आणि मापदंड लागतो — दोन्ही इच्छा पुरवते. धीराला काहीच नको असते, लाभाची सूक्ष्मतम आशासुद्धा नाही; आत्म्यातील त्याची तृप्ती ही अशी पूर्णता आहे जिथे जगाची मापे पोहोचू शकत नाहीत. अतुलनीयता अहंकार नसून अद्वैताचा तार्किक परिणाम आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Sureśvara</div><div class="lang-en"><div class="trans-label">English</div><p>Desirelessness is itself the form of liberation: the mind that wants nothing is already Brahman, for want is the only distance between the jīva and the Self. &#x27;Even in hopelessness&#x27; — when every worldly prop is gone — the sage&#x27;s fullness proves it never depended on props.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निःस्पृहता हेच मोक्षाचे स्वरूप आहे: ज्याला काहीच नको असते ते मन आधीच ब्रह्म आहे, कारण इच्छाच जीव आणि आत्मा यांच्यातील एकमेव अंतर आहे. &#x27;निराशेतही&#x27; — सर्व जागतिक आधार गेले तरी — धीराची पूर्णता सिद्ध करते की ती आधारांवर कधीच अवलंबून नव्हती.</p></div></div><div class="commentary"><div class="src">Padmapāda</div><div class="lang-en"><div class="trans-label">English</div><p>Comparison requires a second; the non-dual Self has no peer by definition. The verse is not praising a man but stating a metaphysical fact: what is one without a second cannot be ranked, only recognized.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तुलनेला दुसरे लागते; अद्वैत आत्म्याला व्याख्येनेच जोडीदार नाही. हा श्लोक माणसाची स्तुती करत नसून तत्त्वमीमांसात्मक सत्य सांगतो: जे एकमेवाद्वितीय आहे त्याला क्रमवारी लावता येत नाही, फक्त ओळखता येते.</p></div></div><div class="commentary"><div class="src">Swami Nityasvarupananda</div><div class="lang-en"><div class="trans-label">English</div><p>True greatness is not in possessions but in the mind&#x27;s freedom from want — this, and not titles or kingdoms, is what makes a mahātmā. Janaka the king is being shown a royalty that needs no throne: the empire of a desireless mind.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>खरी महानता मालमत्तेत नसून इच्छामुक्त मनात आहे — हेच, पदव्या वा राज्ये नव्हे, महात्मा घडवते. जनक राजाला सिंहासन न लागणारे राजपद दाखवले जात आहे: निःस्पृह मनाचे साम्राज्य.</p></div></div>
+
+<div class="pagenav"><a href="verse-11.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 11</div></a><a class="next" href="verse-13.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 13</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ तत्सत् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Aṣṭāvakra Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अष्टावक्रगीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ashtavakra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

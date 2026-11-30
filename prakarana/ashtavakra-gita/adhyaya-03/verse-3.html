@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Self-Knowledge 3 — Aṣṭāvakra: “विश्वं स्फुरति यत्रेदं तरङ्गा इव सागरे।” — English and Marathi translation, word-by-word analysis and commentary. Aṣṭāvakra Gītā Study.">
+<title>Adhyāya 3 — Self-Knowledge 3 — Aṣṭāvakra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Aṣṭāvakra</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ तत्सत् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Aṣṭāvakra</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Aṣṭāvakra Gītā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Self-Knowledge</a><span>&rsaquo;</span><span class="here">Verse 3</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></h1>
+<p class="meta">Adhyāya 3 — Self-Knowledge &middot; <span class="deva">तृतीयः अध्यायः</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">विश्वं स्फुरति यत्रेदं तरङ्गा इव सागरे।<br>सोऽहमस्मीति विज्ञाय किं दीन इव धावसि</div>
+  <div class="verse-iast">viśvaṃ sphurati yatredaṃ taraṅgā iva sāgare ।<br>so&#x27;hamasmīti vijñāya kiṃ dīna iva dhāvasi</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">विश्वम् स्फुरति यत्र इदम् तरङ्गाः इव सागरे ।<br>सः अहम् अस्मि इति विज्ञाय किम् दीनः इव धावसि</div><div class="vig-iast">viśvam sphurati yatra idam taraṅgāḥ iva sāgare |<br>saḥ aham asmi iti vijñāya kim dīnaḥ iva dhāvasi</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">इदम् विश्वम् यत्र तरङ्गाः इव सागरे स्फुरति सः अहम् अस्मि इति विज्ञाय किम् दीनः इव धावसि ।</div><div class="vig-iast">idam viśvam yatra taraṅgāḥ iva sāgare sphurati saḥ aham asmi iti vijñāya kim dīnaḥ iva dhāvasi ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>This universe shines forth in That, like waves in the ocean. Knowing &#x27;I am That&#x27;, why do you run about like a wretch?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हेच विश्व त्याच्यात स्फुरते, सागरातील लाटांप्रमाणे. &#x27;तो मीच आहे&#x27; हे जाणून तू भिकाऱ्यासारखा का धावतोस?</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विश्व</span>
+    <span class="word-iast">viśva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: विश्वम्</div>
+  <p class="word-meaning lang-en">the universe, all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विश्व, सर्व जगत्</p>
+  <div class="word-usage">
+    <div class="deva">यत्र विश्वं प्रतिष्ठितम्</div>
+    <div class="usage-iast">yatra viśvaṃ pratiṣṭhitam</div>
+    <div class="usage-meaning lang-en">In which the universe is established.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्यात विश्व प्रतिष्ठित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्फुरति</span>
+    <span class="word-iast">sphurati</span>
+  </div>
+  <div><span class="word-grammar">verb, root √sphur, 6th class, parasmaipada, present 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">shines forth, throbs, manifests</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्फुरते, प्रकट होते</p>
+  <div class="word-usage">
+    <div class="deva">चितिः सर्वत्र स्फुरति</div>
+    <div class="usage-iast">citiḥ sarvatra sphurati</div>
+    <div class="usage-meaning lang-en">Consciousness shines forth everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चैतन्य सर्वत्र स्फुरते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्र</span>
+    <span class="word-iast">yatra</span>
+  </div>
+  <div><span class="word-grammar">indeclinable; relative adverb of place</span></div>
+  
+  <p class="word-meaning lang-en">where, wherein</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेथे, ज्यात</p>
+  <div class="word-usage">
+    <div class="deva">यत्र योगेश्वरः कृष्णः</div>
+    <div class="usage-iast">yatra yogeśvaraḥ kṛṣṇaḥ</div>
+    <div class="usage-meaning lang-en">Where Krishna, the lord of yoga, is.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेथे योगेश्वर कृष्ण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इदं सर्वं यदयमात्मा</div>
+    <div class="usage-iast">idaṃ sarvaṃ yad ayam ātmā</div>
+    <div class="usage-meaning lang-en">All this is what this Self is.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सर्व हाच आत्मा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तरङ्ग</span>
+    <span class="word-iast">taraṅga</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: तरङ्गाः</div>
+  <p class="word-meaning lang-en">wave</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाट</p>
+  <div class="word-usage">
+    <div class="deva">तरङ्गाः सागरे यथा</div>
+    <div class="usage-iast">taraṅgāḥ sāgare yathā</div>
+    <div class="usage-meaning lang-en">As waves in the ocean.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सागरातील लाटांप्रमाणे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इव</span>
+    <span class="word-iast">iva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable; particle of comparison</span></div>
+  
+  <p class="word-meaning lang-en">like, as it were, as if</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमाणे, जणू</p>
+  <div class="word-usage">
+    <div class="deva">मृगतृष्णाजलमिव</div>
+    <div class="usage-iast">mṛgatṛṣṇājalam iva</div>
+    <div class="usage-meaning lang-en">Like the water of a mirage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृगजळाप्रमाणे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सागर</span>
+    <span class="word-iast">sāgara</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, locative singular</span></div>
+  <div class="word-form">In this verse: सागरे</div>
+  <p class="word-meaning lang-en">ocean</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सागर, समुद्र</p>
+  <div class="word-usage">
+    <div class="deva">सागरे तरङ्गाः प्रभवन्ति</div>
+    <div class="usage-iast">sāgare taraṅgāḥ prabhavanti</div>
+    <div class="usage-meaning lang-en">Waves arise in the ocean.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सागरात लाटा उठतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">he, that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">स विद्वानिति मन्यते</div>
+    <div class="usage-iast">sa vidvān iti manyate</div>
+    <div class="usage-meaning lang-en">He thinks himself learned.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो स्वतःला विद्वान समजतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं ब्रह्मास्मि</div>
+    <div class="usage-iast">ahaṃ brahmāsmi</div>
+    <div class="usage-meaning lang-en">I am Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मीच ब्रह्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √as, 2nd class, parasmaipada, present 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">सोऽहमस्मि</div>
+    <div class="usage-iast">so &#x27;ham asmi</div>
+    <div class="usage-meaning lang-en">I am He.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मीच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable; quotative particle</span></div>
+  
+  <p class="word-meaning lang-en">thus (marks direct speech or thought)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे (उद्धरणदर्शक)</p>
+  <div class="word-usage">
+    <div class="deva">अहमिति मन्यते</div>
+    <div class="usage-iast">aham iti manyate</div>
+    <div class="usage-meaning lang-en">He thinks &#x27;I&#x27;.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो &#x27;मी&#x27; असे मानतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विज्ञाय</span>
+    <span class="word-iast">vijñāya</span>
+  </div>
+  <div><span class="word-grammar">indeclinable; absolutive of √jñā with prefix vi</span></div>
+  
+  <p class="word-meaning lang-en">having realized</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणून</p>
+  <div class="word-usage">
+    <div class="deva">सोऽहमस्मीति विज्ञाय</div>
+    <div class="usage-iast">so &#x27;ham asmīti vijñāya</div>
+    <div class="usage-meaning lang-en">Having realized &#x27;I am He&#x27;.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;तो मीच आहे&#x27; हे जाणून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दीन</span>
+    <span class="word-iast">dīna</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: दीनः</div>
+  <p class="word-meaning lang-en">wretched, miserable, pitiable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दीन, दुर्दैवी</p>
+  <div class="word-usage">
+    <div class="deva">दीनं मां नावमन्यस्व</div>
+    <div class="usage-iast">dīnaṃ māṃ nāvamanyasva</div>
+    <div class="usage-meaning lang-en">Do not despise me, wretched as I am.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दीन अशा माझा अवमान करू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धावसि</span>
+    <span class="word-iast">dhāvasi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √dhāv, 1st class, parasmaipada, present 2nd person singular</span></div>
+  
+  <p class="word-meaning lang-en">you run, you rush about</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू धावतोस</p>
+  <div class="word-usage">
+    <div class="deva">किं दीन इव धावसि</div>
+    <div class="usage-iast">kiṃ dīna iva dhāvasi</div>
+    <div class="usage-meaning lang-en">Why do you run about like a wretch?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दीनासारखा का धावतोस?</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The wave never leaves the ocean, and the universe never leaves the Self in which it appears. The seeker&#x27;s frantic running — begging fulfilment from objects — is absurd the moment he knows himself as the substratum of all: the beggar was the king all along, and the running was the only poverty.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>लाट सागर सोडत नाही, आणि ज्यात ते भासते त्या आत्म्याला विश्व सोडत नाही. वस्तूंकडून पूर्णत्वाची भीक मागणारी साधकाची धावपळ तो स्वतःच सर्वांचा आधार आहे हे जाणताच निरर्थक ठरते: भिकारी खरोखर राजाच होता, आणि धावणेच एकमेव दारिद्र्य होते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Padmapāda</div><div class="lang-en"><div class="trans-label">English</div><p>An effect is never separate from its material cause: waves are only water named differently. So the universe, shining in the Self, is nothing but the Self appearing — and the one who knows &#x27;I am That&#x27; cannot coherently chase after his own appearance as if it were elsewhere.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कार्य आपल्या उपादानकारणापासून कधीच वेगळे नसते: लाटा म्हणजे फक्त वेगळ्या नावाने ओळखले जाणारे पाणी. तसेच आत्म्यात भासणारे विश्व म्हणजे भासणारा आत्माच — आणि &#x27;तो मीच आहे&#x27; हे जाणणारा आपल्याच भासामागे, तो अन्यत्र असल्यासारखे, धावू शकत नाही.</p></div></div><div class="commentary"><div class="src">Sri Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Man runs because he has forgotten his own infinitude and begs from the finite what only the Infinite can give. To remember &#x27;I am That&#x27; is to stop — not from exhaustion, but because the goal was never ahead of him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>माणूस धावतो कारण तो आपली अनंतता विसरला आहे आणि जे केवळ अनंत देऊ शकते ते मर्यादिताकडून भीक मागतो. &#x27;तो मीच आहे&#x27; हे आठवणे म्हणजे थांबणे — थकव्याने नव्हे, तर ध्येय कधीच त्याच्यापुढे नव्हते म्हणून.</p></div></div><div class="commentary"><div class="src">Swami Nityasvarupananda</div><div class="lang-en"><div class="trans-label">English</div><p>The &#x27;dīna&#x27; — the wretch — is the jīva begging happiness from objects while being bliss itself. Aṣṭāvakra&#x27;s question is meant to sting: every such run is a public denial of the Self you claim to know.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;दीन&#x27; म्हणजे स्वतः आनंदस्वरूप असूनही वस्तूंकडून सुखाची भीक मागणारा जीव. अष्टावक्रांचा प्रश्न टोचण्यासाठी आहे: अशी प्रत्येक धाव म्हणजे तुम्ही जाणल्याचा दावा करता त्या आत्म्याचा जाहीर इन्कार आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-2.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 2</div></a><a class="next" href="verse-4.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 4</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ तत्सत् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Aṣṭāvakra Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अष्टावक्रगीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ashtavakra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

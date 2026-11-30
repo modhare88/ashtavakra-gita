@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 20 — Where Are the Elements? 5 — Aṣṭāvakra: “क्व कर्ता क्व च वा भोक्ता निष्क्रियं स्फुरणं क्व वा।” — English and Marathi translation, word-by-word analysis and commentary. Aṣṭāvakra Gītā Study.">
+<title>Adhyāya 20 — Where Are the Elements? 5 — Aṣṭāvakra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Aṣṭāvakra</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ तत्सत् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Aṣṭāvakra</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Aṣṭāvakra Gītā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 20 — Where Are the Elements?</a><span>&rsaquo;</span><span class="here">Verse 5</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></h1>
+<p class="meta">Adhyāya 20 — Where Are the Elements? &middot; <span class="deva">विंशः अध्यायः</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">क्व कर्ता क्व च वा भोक्ता निष्क्रियं स्फुरणं क्व वा।<br>क्वापरोक्षं फलं वा क्व निःस्वभावस्य मे सदा</div>
+  <div class="verse-iast">kva kartā kva ca vā bhoktā niṣkriyaṃ sphuraṇaṃ kva vā ।<br>kvāparokṣaṃ phalaṃ vā kva niḥsvabhāvasya me sadā</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">क्व कर्ता क्व च वा भोक्ता निष्क्रियम् स्फुरणम् क्व वा ।<br>क्व अपरोक्षम् फलम् वा क्व निःस्वभावस्य मे सदा ।</div><div class="vig-iast">kva kartā kva ca vā bhoktā niṣkriyam sphuraṇam kva vā | kva aparokṣam phalam vā kva niḥsvabhāvasya me sadā |</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">निःस्वभावस्य मे सदा कर्ता क्व भोक्ता क्व च वा निष्क्रियम् स्फुरणम् क्व वा अपरोक्षम् क्व फलम् क्व वा (अस्ति) ।</div><div class="vig-iast">niḥsvabhāvasya me sadā kartā kva bhoktā kva ca vā niṣkriyam sphuraṇam kva vā aparokṣam kva phalam kva vā (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Where is the doer? Where is the enjoyer? Where is actionless pulsation? Where is direct realization? Where is the fruit — for me who am ever without any intrinsic nature?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कर्ता कुठे? भोक्ता कुठे? निष्क्रिय स्फुरण कुठे? अपरोक्ष साक्षात्कार कुठे? फळ कुठे? — माझ्यासाठी, जो सदा स्वभावरहित आहे.</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्तृ</span>
+    <span class="word-iast">kartṛ</span>
+  </div>
+  <div><span class="word-grammar">agent noun (root √kṛ + -tṛc), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: कर्ता</div>
+  <p class="word-meaning lang-en">the doer, agent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्ता</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा कर्ता न भवति।</div>
+    <div class="usage-iast">ātmā kartā na bhavati।</div>
+    <div class="usage-meaning lang-en">The Self is not a doer.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा कर्ता नसतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोक्तृ</span>
+    <span class="word-iast">bhoktṛ</span>
+  </div>
+  <div><span class="word-grammar">agent noun (root √bhuj + -tṛc), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: भोक्ता</div>
+  <p class="word-meaning lang-en">the enjoyer, experiencer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोक्ता, भोगणारा</p>
+  <div class="word-usage">
+    <div class="deva">जीवः कर्मफलस्य भोक्ता।</div>
+    <div class="usage-iast">jīvaḥ karmaphalasya bhoktā।</div>
+    <div class="usage-meaning lang-en">The individual soul is the enjoyer of the fruits of action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीव हा कर्मफळाचा भोक्ता आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निष्क्रिय</span>
+    <span class="word-iast">niṣkriya</span>
+  </div>
+  <div><span class="word-grammar">adjective, compound (neg. tatpuruṣa: nis + kriyā), neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: निष्क्रियं</div>
+  <p class="word-meaning lang-en">actionless, without activity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निष्क्रिय</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा निष्क्रियोऽसङ्गः।</div>
+    <div class="usage-iast">ātmā niṣkriyo&#x27;saṅgaḥ।</div>
+    <div class="usage-meaning lang-en">The Self is actionless and unattached.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा निष्क्रिय आणि असंग आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्फुरण</span>
+    <span class="word-iast">sphuraṇa</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular (root √sphur, &#x27;to throb, flash&#x27;)</span></div>
+  <div class="word-form">In this verse: स्फुरणं</div>
+  <p class="word-meaning lang-en">pulsation, throb, flash of manifestation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्फुरण, स्पंदन</p>
+  <div class="word-usage">
+    <div class="deva">चितः स्फुरणं जगत्।</div>
+    <div class="usage-iast">citaḥ sphuraṇaṃ jagat।</div>
+    <div class="usage-meaning lang-en">The world is the pulsation of consciousness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग हे चितीचे स्फुरण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपरोक्ष</span>
+    <span class="word-iast">aparokṣa</span>
+  </div>
+  <div><span class="word-grammar">adjective, compound (a + parokṣa), neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: क्वापरोक्षं (क्व अपरोक्षम्)</div>
+  <p class="word-meaning lang-en">direct, immediate, not beyond the eye</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपरोक्ष, प्रत्यक्ष</p>
+  <div class="word-usage">
+    <div class="deva">अपरोक्षज्ञानं ब्रह्मसाक्षात्कारः।</div>
+    <div class="usage-iast">aparokṣajñānaṃ brahmasākṣātkāraḥ।</div>
+    <div class="usage-meaning lang-en">Direct knowledge is the realization of Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपरोक्षज्ञान हाच ब्रह्मसाक्षात्कार आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">फल</span>
+    <span class="word-iast">phala</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: फलं</div>
+  <p class="word-meaning lang-en">fruit, result</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फळ, परिणाम</p>
+  <div class="word-usage">
+    <div class="deva">कर्मणः फलमवश्यंभावि।</div>
+    <div class="usage-iast">karmaṇaḥ phalamavaśyaṃbhāvi।</div>
+    <div class="usage-meaning lang-en">The fruit of action is inevitable.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्माचे फळ अवश्यंभावी आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निःस्वभाव</span>
+    <span class="word-iast">niḥsvabhāva</span>
+  </div>
+  <div><span class="word-grammar">adjective, compound (bahuvrīhi: nis + svabhāva), masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: निःस्वभावस्य</div>
+  <p class="word-meaning lang-en">without intrinsic nature, natureless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वभावरहित, नि:स्वभाव</p>
+  <div class="word-usage">
+    <div class="deva">शून्यं निःस्वभावमुच्यते।</div>
+    <div class="usage-iast">śūnyaṃ niḥsvabhāvamucyate।</div>
+    <div class="usage-meaning lang-en">The void is said to be without intrinsic nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शून्य हे नि:स्वभाव म्हटले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वभाव</span>
+    <span class="word-iast">svabhāva</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine</span></div>
+  
+  <p class="word-meaning lang-en">intrinsic nature, own-being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वभाव, स्वतःचे असणे</p>
+  <div class="word-usage">
+    <div class="deva">अग्नेः स्वभाव उष्णता।</div>
+    <div class="usage-iast">agneḥ svabhāva uṣṇatā।</div>
+    <div class="usage-meaning lang-en">Heat is the intrinsic nature of fire.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उष्णता हा अग्नीचा स्वभाव आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदा</span>
+    <span class="word-iast">sadā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">always</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सदा</p>
+  <div class="word-usage">
+    <div class="deva">सदा सन्तुष्टो योगी।</div>
+    <div class="usage-iast">sadā santuṣṭo yogī।</div>
+    <div class="usage-meaning lang-en">The yogi is always content.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी सदा संतुष्ट असतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Doer and enjoyer — the two pillars of saṃsāra — vanish together, since each needs the other. Even &#x27;actionless pulsation,&#x27; the subtlest description of consciousness stirring, is too much to say. And &#x27;direct realization&#x27; with its &#x27;fruit&#x27; belongs to the seeker&#x27;s grammar; where there is no intrinsic nature to grasp, there is nothing to realize and no fruit to gather. The Self is niḥsvabhāva — not even &#x27;natured.&#x27;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कर्ता आणि भोक्ता — संसाराचे दोन स्तंभ — एकत्र विरतात, कारण प्रत्येकाला दुसऱ्याची गरज असते. &#x27;निष्क्रिय स्फुरण&#x27; हे चैतन्याच्या हालचालीचे अतिसूक्ष्म वर्णनसुद्धा जास्तच बोलणे आहे. आणि &#x27;अपरोक्ष साक्षात्कार&#x27; त्याच्या &#x27;फळा&#x27;सह साधकाच्या व्याकरणाचे आहे; जेथे धरण्यासारखा स्वभावच नाही तेथे साक्षात्कार करण्यासारखे काही नाही आणि गोळा करण्यासारखे फळ नाही. आत्मा निःस्वभाव आहे — &#x27;स्वभाववान&#x27;ही नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Śaṅkara</div><div class="lang-en"><div class="trans-label">English</div><p>Doership and enjoyership are superimposed on the Self by ignorance; they fall together like the two ends of a stick. To ask where the doer is after knowledge is to ask where the snake is after the rope is seen.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कर्तृत्व आणि भोक्तृत्व अज्ञानाने आत्म्यावर अध्यस्त आहेत; ते काठीच्या दोन टोकांसारखे एकत्र पडतात. ज्ञानानंतर कर्ता कुठे असे विचारणे म्हणजे दोरी दिसल्यावर साप कुठे असे विचारण्यासारखे आहे.</p></div></div><div class="commentary"><div class="src">Swami Chinmayananda</div><div class="lang-en"><div class="trans-label">English</div><p>Even the phrase &#x27;actionless pulsation&#x27; is a concession — a last poetic attempt to describe the indescribable. The verse takes even that back, for the Self has no nature to pulsate, no stillness to contrast with motion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;निष्क्रिय स्फुरण&#x27; हा शब्दप्रयोगसुद्धा एक सवलत आहे — अवर्णनीयाचे वर्णन करण्याचा शेवटचा काव्यात्मक प्रयत्न. हा श्लोक तोही परत घेतो, कारण आत्म्याला स्फुरण पावणारा स्वभाव नाही, गतीशी विरोध करणारी स्थिरताही नाही.</p></div></div><div class="commentary"><div class="src">Swami Vivekananda</div><div class="lang-en"><div class="trans-label">English</div><p>Realization with a fruit is still business — a transaction between a seeker and a goal. Where there is no nature to be improved and no lack to be filled, the whole economy of seeking collapses, and what remains is simply what is.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>फळासह साक्षात्कार हा अजूनही व्यवहारच आहे — साधक आणि ध्येय यांच्यातील देवाणघेवाण. जेथे सुधारण्यासारखा स्वभाव नाही आणि भरण्यासारखी उणीव नाही तेथे साधनेची संपूर्ण अर्थव्यवस्था कोसळते आणि जे शिल्लक राहते ते केवळ जे आहे तेच.</p></div></div>
+
+<div class="pagenav"><a href="verse-4.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 4</div></a><a class="next" href="verse-6.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 6</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ तत्सत् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Aṣṭāvakra Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अष्टावक्रगीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ashtavakra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

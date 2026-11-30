@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 18 — The Hundred Verses on the Knower 16 — Aṣṭāvakra: “येन दृष्टं परं ब्रह्म सोऽहं ब्रह्मेति चिन्तयेत्।” — English and Marathi translation, word-by-word analysis and commentary. Aṣṭāvakra Gītā Study.">
+<title>Adhyāya 18 — The Hundred Verses on the Knower 16 — Aṣṭāvakra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Aṣṭāvakra</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ तत्सत् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Aṣṭāvakra</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Aṣṭāvakra Gītā</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 18 — The Hundred Verses on the Knower</a><span>&rsaquo;</span><span class="here">Verse 16</span>
+</div>
+<h1><span class="bl-en lang-en">Verse 16</span><span class="bl-mr lang-mr">श्लोक 16</span></h1>
+<p class="meta">Adhyāya 18 — The Hundred Verses on the Knower &middot; <span class="deva">अष्टादशः अध्यायः</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">येन दृष्टं परं ब्रह्म सोऽहं ब्रह्मेति चिन्तयेत्।<br>किं चिन्तयति निश्चिन्तो द्वितीयं यो न पश्यति</div>
+  <div class="verse-iast">yena dṛṣṭaṃ paraṃ brahma so&#x27;haṃ brahmeti cintayet ।<br>kiṃ cintayati niścinto dvitīyaṃ yo na paśyati</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">येन दृष्टं परं ब्रह्म सः अहं ब्रह्म इति चिन्तयेत्।<br>किं चिन्तयति निश्चिन्तः द्वितीयं यः न पश्यति</div><div class="vig-iast">yena dṛṣṭaṃ paraṃ brahma saḥ ahaṃ brahma iti cintayet ।<br>kiṃ cintayati niścintaḥ dvitīyaṃ yaḥ na paśyati</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">येन परं ब्रह्म दृष्टम् (अस्ति) सः अहम् ब्रह्म इति चिन्तयेत् । यः द्वितीयम् न पश्यति निश्चिन्तः किम् चिन्तयति ।</div><div class="vig-iast">yena param brahma dṛṣṭam (asti) saḥ aham brahma iti cintayet । yaḥ dvitīyam na paśyati niścintaḥ kim cintayati ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>One by whom the supreme Brahman has been seen should meditate, &#x27;I am Brahman.&#x27; But what does the carefree one meditate upon — he who sees no second?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्याने परब्रह्म पाहिले आहे, त्याने &#x27;मीच ब्रह्म आहे&#x27; असे चिंतन करावे. पण ज्याला दुसरे काहीही दिसत नाही, असा निश्चिंत पुरुष कशाचे चिंतन करणार?</p></div></div>
+</div>
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, relative, neuter, instrumental singular</span></div>
+  <div class="word-form">In this verse: येन</div>
+  <p class="word-meaning lang-en">by whom, by which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याच्याद्वारे, ज्याने</p>
+  <div class="word-usage">
+    <div class="deva">येन विना न सिध्यति तत् साधनम्।</div>
+    <div class="usage-iast">yena vinā na sidhyati tat sādhanam ।</div>
+    <div class="usage-meaning lang-en">That without which nothing is accomplished is the means.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याच्यावाचून काही सिद्ध होत नाही तेच साधन होय.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृष्ट</span>
+    <span class="word-iast">dṛṣṭa</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of √dṛś (to see), neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: दृष्टं</div>
+  <p class="word-meaning lang-en">seen, perceived, realized</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहिलेले, साक्षात्कार झालेले</p>
+  <div class="word-usage">
+    <div class="deva">दृष्टं सत्यं श्रुतं सत्यमिति वेदवचनम्।</div>
+    <div class="usage-iast">dṛṣṭaṃ satyaṃ śrutaṃ satyamiti vedavacanam ।</div>
+    <div class="usage-meaning lang-en">&#x27;The seen is true, the heard is true&#x27; — so says the Vedic word.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;पाहिलेले सत्य, ऐकलेले सत्य&#x27; असे वेदवचन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पर</span>
+    <span class="word-iast">para</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: परं</div>
+  <p class="word-meaning lang-en">supreme, highest, ultimate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम, सर्वोच्च</p>
+  <div class="word-usage">
+    <div class="deva">परं ब्रह्म परं धाम पवित्रं परमं भवान्।</div>
+    <div class="usage-iast">paraṃ brahma paraṃ dhāma pavitraṃ paramaṃ bhavān ।</div>
+    <div class="usage-meaning lang-en">You are the supreme Brahman, the supreme abode, the supreme purity.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तूच परब्रह्म, परम धाम, परम पवित्र आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मन्</span>
+    <span class="word-iast">brahman</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: ब्रह्म</div>
+  <p class="word-meaning lang-en">Brahman, the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म, परमात्मतत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं ज्ञानमनन्तं ब्रह्मेति श्रुतिः।</div>
+    <div class="usage-iast">satyaṃ jñānamanantaṃ brahmeti śrutiḥ ।</div>
+    <div class="usage-meaning lang-en">&#x27;Brahman is truth, knowledge, infinite&#x27; — so says the Śruti.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;ब्रह्म सत्य, ज्ञान, अनंत आहे&#x27; असे श्रुती सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun, demonstrative, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">he, that one</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">स पण्डितो मतो लोके यः सर्वं समदर्शनः।</div>
+    <div class="usage-iast">sa paṇḍito mato loke yaḥ sarvaṃ samadarśanaḥ ।</div>
+    <div class="usage-meaning lang-en">He is deemed wise in the world who sees all with equal vision.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो सर्वांकडे समदृष्टीने पाहतो तोच जगात पंडित मानला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, first person, nominative singular</span></div>
+  <div class="word-form">In this verse: अहं</div>
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं ब्रह्मास्मीति महावाक्यम्।</div>
+    <div class="usage-iast">ahaṃ brahmāsmīti mahāvākyam ।</div>
+    <div class="usage-meaning lang-en">&#x27;I am Brahman&#x27; — this is the great Vedic sentence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;अहं ब्रह्मास्मि&#x27; हे महावाक्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">thus; marks quoted thought or speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे; उद्धृत विचार दर्शवणारे अव्यय</p>
+  <div class="word-usage">
+    <div class="deva">सोऽहमिति ध्यायेत् मुमुक्षुः।</div>
+    <div class="usage-iast">so&#x27;hamiti dhyāyet mumukṣuḥ ।</div>
+    <div class="usage-meaning lang-en">The seeker of liberation should meditate &#x27;I am He.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुमुक्षूने &#x27;सोऽहम्&#x27; असे ध्यान करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चिन्त्</span>
+    <span class="word-iast">cint</span>
+  </div>
+  <div><span class="word-grammar">verb, root √cint (to think, meditate), optative, 3rd person singular</span></div>
+  <div class="word-form">In this verse: चिन्तयेत्</div>
+  <p class="word-meaning lang-en">one should meditate / reflect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चिंतन करावे</p>
+  <div class="word-usage">
+    <div class="deva">आत्मानं सततं चिन्तयेत् योगी।</div>
+    <div class="usage-iast">ātmānaṃ satataṃ cintayet yogī ।</div>
+    <div class="usage-meaning lang-en">The yogin should constantly reflect on the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्याने सतत आत्म्याचे चिंतन करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar">pronoun, interrogative, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: किं</div>
+  <p class="word-meaning lang-en">what?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय?</p>
+  <div class="word-usage">
+    <div class="deva">किं करोमि क्व गच्छामीति मूढः पृच्छति।</div>
+    <div class="usage-iast">kiṃ karomi kva gacchāmīti mūḍhaḥ pṛcchati ।</div>
+    <div class="usage-meaning lang-en">&#x27;What shall I do, where shall I go?&#x27; — so asks the deluded one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;मी काय करू, कुठे जाऊ?&#x27; असे मूढ विचारतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निश्चिन्त</span>
+    <span class="word-iast">niścinta</span>
+  </div>
+  <div><span class="word-grammar">adjective (compound: nis + cintā), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: निश्चिन्तः</div>
+  <p class="word-meaning lang-en">carefree, free from anxious thought</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निश्चिंत, चिंतारहित</p>
+  <div class="word-usage">
+    <div class="deva">निश्चिन्तो वर्तते ज्ञानी संसारे अपि।</div>
+    <div class="usage-iast">niścinto vartate jñānī saṃsāre api ।</div>
+    <div class="usage-meaning lang-en">The knower abides carefree even in the midst of the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी संसारात असूनही निश्चिंत असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्वितीय</span>
+    <span class="word-iast">dvitīya</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: द्वितीयं</div>
+  <p class="word-meaning lang-en">a second thing, something other</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुसरे काही</p>
+  <div class="word-usage">
+    <div class="deva">द्वितीयाद् वै भयं भवतीति श्रुतिः।</div>
+    <div class="usage-iast">dvitīyād vai bhayaṃ bhavatīti śrutiḥ ।</div>
+    <div class="usage-meaning lang-en">&#x27;Fear arises indeed from a second&#x27; — so says the Śruti.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;दुसऱ्यापासूनच भय उत्पन्न होते&#x27; असे श्रुती सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृश्</span>
+    <span class="word-iast">dṛś</span>
+  </div>
+  <div><span class="word-grammar">verb, root √dṛś (to see), present, 3rd person singular</span></div>
+  <div class="word-form">In this verse: पश्यति</div>
+  <p class="word-meaning lang-en">he sees</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो पाहतो</p>
+  <div class="word-usage">
+    <div class="deva">यः सर्वं ब्रह्म पश्यति स पश्यति।</div>
+    <div class="usage-iast">yaḥ sarvaṃ brahma paśyati sa paśyati ।</div>
+    <div class="usage-meaning lang-en">He who sees all as Brahman truly sees.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो सर्वांना ब्रह्म म्हणून पाहतो तोच खरा पाहतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>&#x27;I am Brahman&#x27; is medicine for the seeker, not the food of the finder. Meditation needs three things — a meditator, an act, and an object — but where no second is seen, even the thought &#x27;I am Brahman&#x27; would be one thought too many. The teaching is graduated: use the thought to destroy all other thoughts, then let even that last thought fall away, like the stick used to stir a funeral pyre that is finally thrown into the fire itself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;अहं ब्रह्मास्मि&#x27; हे साधकासाठी औषध आहे, सिद्धासाठी अन्न नव्हे. ध्यानाला तीन गोष्टी लागतात — ध्याता, ध्यानक्रिया आणि ध्येय; पण जिथे दुसरे काहीच दिसत नाही तिथे &#x27;मी ब्रह्म आहे&#x27; हाही एकच विचार जास्त ठरतो. हा उपदेश क्रमिक आहे: सर्व विचार नष्ट करण्यासाठी या एका विचाराचा उपयोग करा, मग तो शेवटचा विचारही सोडून द्या — जसे चितेची लाकडे हलवायला वापरलेली काठी शेवटी त्याच आगीत टाकली जाते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Śaṅkara</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara distinguishes the injunction from the fruit: &#x27;I am Brahman&#x27; is prescribed as an upāsanā, a deliberate counter-thought, for the mind still caught in duality. For the one in whom the knowledge &#x27;I am Brahman&#x27; has dawned as direct experience, no prescription remains, because injunctions apply only where there is a doer and a deed yet to be done.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य विधी आणि फल यांत भेद करतात: द्वैतात अडकलेल्या मनासाठी &#x27;अहं ब्रह्मास्मि&#x27; ही उपासना म्हणून, एक जाणीवपूर्वक प्रतिविचार म्हणून सांगितली आहे. ज्याला &#x27;मी ब्रह्म आहे&#x27; हे ज्ञान प्रत्यक्ष अनुभव म्हणून उदय पावले आहे त्याच्यासाठी कोणताही विधी उरत नाही, कारण विधी तिथेच लागू होतात जिथे कर्ता आणि करायचे कर्म शिल्लक असते.</p></div></div><div class="commentary"><div class="src">Swami Chinmayananda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayananda compares the mahāvākya to a thorn used to remove a thorn: the seeker holds the thought &#x27;I am Brahman&#x27; to expel every limited self-notion, and in the end throws away the thorn-thought too. The liberated one does not sit repeating &#x27;I am Brahman,&#x27; for that would keep a subtle duality of thinker and thought alive.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद महावाक्याची तुलना काट्याने काटा काढण्याशी करतात: साधक प्रत्येक मर्यादित आत्मकल्पना घालवण्यासाठी &#x27;अहं ब्रह्मास्मि&#x27; हा विचार धरतो आणि शेवटी तो काटा-विचारही फेकून देतो. मुक्त पुरुष &#x27;अहं ब्रह्मास्मि&#x27; चा जप करत बसत नाही, कारण त्याने विचार करणारा आणि विचार यांतील सूक्ष्म द्वैत जिवंत राहील.</p></div></div><div class="commentary"><div class="src">Ramana Maharshi</div><div class="lang-en"><div class="trans-label">English</div><p>Ramana taught that the thought &#x27;I am Brahman&#x27; is useful only to destroy other thoughts; the Self needs no thought of itself, just as a lamp needs no second lamp to reveal it. To the one who abides as the Self, asking what he meditates on is like asking what the eye sees when there is nothing before it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रमण महर्षी शिकवत की &#x27;अहं ब्रह्मास्मि&#x27; हा विचार फक्त इतर विचार नष्ट करण्यासाठी उपयुक्त आहे; आत्म्याला स्वतःचा विचार लागत नाही, जसे दिव्याला स्वतःला प्रकट करण्यासाठी दुसऱ्या दिव्याची गरज नसते. जो आत्मस्वरूपात स्थित आहे त्याला तो कशाचे ध्यान करतो असे विचारणे, डोळ्यासमोर काहीच नसताना डोळा काय पाहतो असे विचारण्यासारखे आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-15.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 15</div></a><a class="next" href="verse-17.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 17</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ तत्सत् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Aṣṭāvakra Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अष्टावक्रगीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ashtavakra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
